@@ -1,0 +1,1001 @@
+User_ID,Activity_Type,Timestamp,Duration,Location,Device_Type
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,login,2026-01-19 02:38:09,0.85,East Richard,desktop
+5304317f-af42-412f-b838-b3268e944239,purchase,2026-04-04 11:17:34,4.27,Port Richard,mobile
+7914c120-c8dc-419f-be35-11287900f7f9,login,2026-01-12 09:15:38,17.76,South Aaron,mobile
+972a8469-1641-4f82-8b9d-2434e465e150,login,2026-03-17 19:29:50,6.64,Saramouth,tablet
+1064005c-3985-43cf-bf76-be1d1efa2197,login,2026-02-25 09:21:27,16.88,Hortonside,tablet
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,view,2026-05-09 12:32:37,6.69,Mooreport,tablet
+9132b63e-f162-47e4-a9c3-49e03602f8ac,login,2026-02-12 06:33:34,22.79,New Jillton,mobile
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,view,2026-05-26 05:49:07,10.27,Brianshire,mobile
+a28defe3-9bf0-4273-9247-6f57a5e5a5ab,click,2026-04-03 13:59:43,3.16,North Susan,desktop
+1a2a73ed-562b-4f79-8374-59eef50bea63,click,2026-01-16 13:20:47,25.44,North Brooke,tablet
+ce177b4e-0837-48a3-9261-a7ab3aa2e4f9,login,2026-05-12 02:43:06,21.92,South David,tablet
+759cde66-bacf-43d0-8b1f-9163ce9ff57f,view,2026-06-22 21:02:22,2.46,New Brooke,desktop
+0f1259e0-a18f-46b6-b535-106e122c9a56,click,2026-05-01 06:31:37,17.36,South Dianeshire,tablet
+47378190-96da-4dac-b2ff-5d2a386ecbe0,login,2026-04-12 12:20:38,19.87,Sarahborough,desktop
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,purchase,2026-05-11 01:08:57,26.01,Johnfurt,desktop
+9132b63e-f162-47e4-a9c3-49e03602f8ac,view,2026-01-26 09:56:13,19.11,Stephenland,desktop
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,click,2026-01-02 19:24:47,10.72,Howellshire,tablet
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,login,2026-01-20 09:56:47,18.31,New Jasonview,mobile
+885f6e66-c2b6-42c5-ba5d-310011b7e948,purchase,2026-01-26 17:17:32,4.99,Nicolebury,desktop
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,purchase,2026-03-13 18:07:15,20.57,Ericside,mobile
+451b4cf3-6123-4df7-b656-af7229d4beef,login,2026-05-17 14:44:01,24.17,Cherylhaven,desktop
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,login,2026-01-02 12:27:29,6.41,Sarahville,tablet
+0f844fef-1931-49ee-a56c-0941fbf24050,click,2026-06-20 12:22:05,6.46,West Darrell,desktop
+1d53434b-b881-49b9-ae27-0da702f06b90,view,2026-01-21 18:49:25,4.37,West Juan,mobile
+5304317f-af42-412f-b838-b3268e944239,click,2026-02-10 21:36:19,22.44,Jamesview,desktop
+66245bfa-4fcc-439a-b683-d2e6337ea2df,view,2026-04-09 03:22:36,10.92,Kington,mobile
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,view,2026-01-18 22:08:31,2.82,Calderonton,mobile
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,purchase,2026-01-01 16:31:26,18.86,Kellieview,tablet
+b8db0672-f42d-47cc-80d4-af5974273ca3,login,2026-02-01 09:01:35,11.6,Arnoldchester,tablet
+5fb8d16c-2720-497d-b2eb-d6899be578c7,click,2026-04-19 22:00:55,29.14,North Charlesberg,mobile
+1825bc54-30be-445f-a835-14f2ceb81f9d,login,2026-04-16 22:38:06,20.48,Port Mikeside,tablet
+134c6c92-ec5b-427c-9fde-4fbf3ff350bf,click,2026-01-29 18:10:01,23.08,Andersonport,desktop
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,click,2026-03-12 19:23:57,13.1,West Jasonbury,desktop
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,click,2026-05-10 12:08:05,29.16,West Kimberlychester,mobile
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,login,2026-05-01 12:29:32,26.13,East Michelle,desktop
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,purchase,2026-06-05 07:44:37,4.67,South Angel,mobile
+a8e56e0c-20de-435d-a031-d750c40db9b4,login,2026-05-24 00:38:21,18.01,Kimberlychester,desktop
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,login,2026-06-05 18:41:12,27.88,West Erik,desktop
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,login,2026-05-17 04:11:35,7.3,South Monicafort,tablet
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,login,2026-02-13 04:36:58,21.98,Port Samantha,mobile
+db20a56e-dc81-4fe7-8eda-8bbb71710434,purchase,2026-03-09 21:31:34,3.94,Loribury,desktop
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,purchase,2026-02-13 06:53:56,8.03,Lake Jamesmouth,tablet
+b8db0672-f42d-47cc-80d4-af5974273ca3,purchase,2026-02-24 02:23:03,27.87,Port Joshuahaven,tablet
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,purchase,2026-03-19 14:38:10,21.42,Sheilaville,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,click,2026-06-20 07:17:42,13.2,Gregoryview,tablet
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,login,2026-01-08 10:17:29,7.51,New Ryanmouth,mobile
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,login,2026-03-26 17:44:34,17.69,South Rachelborough,mobile
+5f987c71-a65e-488e-abf3-ad39fec21bbe,purchase,2026-02-19 11:05:34,0.32,Lake Ryanhaven,tablet
+0f1259e0-a18f-46b6-b535-106e122c9a56,login,2026-06-29 17:29:34,6.95,West Ryan,mobile
+ff50bde4-3825-47b8-9cab-cc97663f1c97,login,2026-05-09 23:34:19,15.47,Cindyville,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,view,2026-05-20 18:17:52,6.51,Williamchester,mobile
+ccf3a171-56dc-4907-ba6c-34ab6712303a,view,2026-03-05 08:07:21,7.37,Terryside,desktop
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,purchase,2026-01-25 17:12:14,2.92,South Elizabeth,tablet
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,click,2026-03-15 14:56:42,12.77,New Ashley,desktop
+310c0c00-3fa7-4104-9bf9-0e27dc96925e,login,2026-03-20 20:26:50,20.23,West Justinchester,tablet
+1a2a73ed-562b-4f79-8374-59eef50bea63,login,2026-06-02 13:54:05,12.14,Stevenmouth,desktop
+5be6128e-18c2-4797-a142-ea7d17be3111,purchase,2026-05-12 04:39:04,5.83,New Thomas,tablet
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,purchase,2026-06-24 23:48:25,12.71,Lake Christopher,desktop
+5fb8d16c-2720-497d-b2eb-d6899be578c7,purchase,2026-04-11 02:10:49,26.25,Clarencebury,mobile
+81f76d1c-2dbc-4134-830f-f46e8026695f,login,2026-05-11 15:27:18,1.61,Jeffreyborough,tablet
+23b8c1e9-3924-46de-beb1-3b9046685257,login,2026-01-29 14:43:09,27.8,North Johnfort,mobile
+fc377a4c-4a15-444d-85e7-ce8a3a578a8e,view,2026-04-29 16:44:35,14.62,South Robertshire,mobile
+c0398710-8976-4334-a281-7efdae849217,login,2026-02-07 18:08:01,5.02,Snyderbury,mobile
+f143262f-dc5c-4eed-8da0-365bf89897b9,click,2026-01-29 15:43:56,27.8,Port Michelleville,desktop
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,view,2026-06-01 03:42:07,20.93,Robinsonhaven,tablet
+9b49bd26-df57-459a-8715-a10343dac043,view,2026-04-01 04:57:33,4.73,New Johnville,desktop
+a28defe3-9bf0-4273-9247-6f57a5e5a5ab,login,2026-03-30 15:15:58,17.42,Port Steven,tablet
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,click,2026-04-14 03:15:14,1.81,Stephaniemouth,tablet
+eb2263dd-87c5-421e-ac24-a3c5c754108f,purchase,2026-04-29 23:10:00,1.8,Rivasside,tablet
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,purchase,2026-03-28 14:06:28,2.15,Lake Michelle,mobile
+7914c120-c8dc-419f-be35-11287900f7f9,purchase,2026-03-29 09:28:37,12.17,Karenview,tablet
+5304317f-af42-412f-b838-b3268e944239,login,2026-05-29 16:57:01,18.62,Simsview,desktop
+b92da22b-21df-406f-8a0b-3c3336d8393a,click,2026-03-27 09:57:17,28.05,Lake Justinview,mobile
+93829b43-922f-415a-a1e3-db63ef7ddc76,click,2026-03-07 05:09:46,7.24,Patricialand,desktop
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,click,2026-01-27 20:52:11,13.77,East Patrick,mobile
+23b8c1e9-3924-46de-beb1-3b9046685257,view,2026-01-30 16:07:26,18.67,North Robert,tablet
+1a2a73ed-562b-4f79-8374-59eef50bea63,login,2026-03-06 06:01:08,16.18,Perryborough,tablet
+ce177b4e-0837-48a3-9261-a7ab3aa2e4f9,purchase,2026-06-11 17:33:15,28.0,Priceshire,mobile
+5304317f-af42-412f-b838-b3268e944239,click,2026-05-16 01:22:19,8.62,Port Nicoleshire,desktop
+a8e56e0c-20de-435d-a031-d750c40db9b4,click,2026-03-15 20:42:14,18.39,Smithstad,tablet
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,login,2026-02-27 23:38:08,20.07,Castanedachester,tablet
+24933b83-7577-40a9-a491-f0b2ea1fca65,login,2026-04-15 12:17:22,28.17,South Jeffrey,mobile
+ce177b4e-0837-48a3-9261-a7ab3aa2e4f9,login,2026-03-26 15:08:34,26.7,Johnsonmouth,tablet
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,purchase,2026-05-10 21:10:37,8.24,Ramseymouth,tablet
+aefcfad8-efc8-4849-b3aa-7efe4458a885,click,2026-06-28 13:22:28,6.19,New Amanda,tablet
+ce177b4e-0837-48a3-9261-a7ab3aa2e4f9,view,2026-06-26 02:35:41,7.61,Vargastown,mobile
+371ecd7b-27cd-4130-8722-9389571aa876,view,2026-01-17 07:13:24,24.9,Taylormouth,mobile
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,click,2026-02-05 06:55:07,23.16,West Nicholasborough,tablet
+ce177b4e-0837-48a3-9261-a7ab3aa2e4f9,purchase,2026-03-30 07:03:08,22.26,Matthewfurt,tablet
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,view,2026-02-24 00:46:11,16.87,Kingland,mobile
+c241330b-01a9-471f-9e8a-774bcf36d58b,purchase,2026-04-02 07:47:19,16.41,Lake Amberstad,desktop
+66245bfa-4fcc-439a-b683-d2e6337ea2df,purchase,2026-02-13 12:57:03,12.95,Port Susanton,mobile
+beb79919-3f22-4af8-a3be-d01d43cf2fde,click,2026-05-27 10:58:53,26.98,East Jamestown,mobile
+28f49481-a0a0-4dc4-a720-9bdf1c11f735,purchase,2026-05-01 15:38:02,20.49,East David,tablet
+5be6128e-18c2-4797-a142-ea7d17be3111,click,2026-05-10 23:54:15,23.43,New Staciemouth,desktop
+01d74256-3860-4ab6-96a4-02f23ae8cc93,purchase,2026-05-16 19:44:34,27.78,Katieburgh,mobile
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,purchase,2026-04-28 15:39:52,26.45,Port Loriport,mobile
+ddd1dfb2-3b98-4ef8-9af6-1a26146d3f31,click,2026-01-21 23:46:36,23.49,West Barbarafurt,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,purchase,2026-03-19 00:32:37,8.08,North Brittany,tablet
+5be6128e-18c2-4797-a142-ea7d17be3111,view,2026-06-11 06:44:39,26.18,North Heidi,desktop
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,purchase,2026-02-28 13:28:37,24.52,Port Tonyaton,desktop
+dc713d96-0c0f-4195-817a-f08a1745d6d8,click,2026-03-09 10:05:12,24.63,Stanleyland,mobile
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,login,2026-04-09 05:56:53,19.83,Alexanderchester,desktop
+ff50bde4-3825-47b8-9cab-cc97663f1c97,click,2026-06-09 16:20:23,25.94,Garciastad,desktop
+dc713d96-0c0f-4195-817a-f08a1745d6d8,view,2026-05-04 10:02:28,20.42,Zimmermanchester,tablet
+ff50bde4-3825-47b8-9cab-cc97663f1c97,login,2026-02-04 04:51:27,3.55,Christinaside,desktop
+ddd1dfb2-3b98-4ef8-9af6-1a26146d3f31,click,2026-05-31 10:05:26,1.24,Marshallshire,tablet
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,click,2026-02-22 02:48:49,21.88,Melissaland,desktop
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,login,2026-02-24 03:53:59,11.62,Sanchezmouth,tablet
+29a3b2e9-5d65-4441-9588-42dea2bc372f,click,2026-04-21 15:41:30,1.43,Rogersfort,desktop
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,purchase,2026-06-15 05:43:39,10.99,Hunterborough,mobile
+93829b43-922f-415a-a1e3-db63ef7ddc76,click,2026-03-10 21:36:15,18.73,Matthewview,tablet
+759cde66-bacf-43d0-8b1f-9163ce9ff57f,click,2026-04-18 22:10:26,15.26,New Stacyland,tablet
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,click,2026-02-16 20:48:02,12.13,Freemanbury,desktop
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,purchase,2026-05-15 02:28:22,5.84,Brewerfort,tablet
+405cacec-8774-49a9-b7d2-1e02ff01cf99,purchase,2026-03-29 00:38:41,18.5,North Kellyfurt,desktop
+c0398710-8976-4334-a281-7efdae849217,login,2026-05-15 07:57:42,9.19,West Elizabeth,mobile
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,click,2026-03-13 15:45:35,14.0,Transtad,desktop
+7914c120-c8dc-419f-be35-11287900f7f9,purchase,2026-03-24 14:59:29,15.38,Michaelmouth,tablet
+fc377a4c-4a15-444d-85e7-ce8a3a578a8e,login,2026-02-22 14:33:43,8.59,Johnville,tablet
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,click,2026-05-21 01:25:43,2.89,West David,mobile
+7914c120-c8dc-419f-be35-11287900f7f9,click,2026-04-15 01:18:25,6.82,East Javier,mobile
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,login,2026-04-05 00:31:44,1.48,Jennyhaven,desktop
+8dcdcd03-969b-4662-8562-8059568cc69b,login,2026-04-26 21:14:47,13.72,Tinaborough,tablet
+b09b2a5c-badc-432a-8159-0f538a0f4efb,purchase,2026-02-27 12:36:30,21.58,West Harry,desktop
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,view,2026-01-03 17:56:10,7.4,West Brandon,tablet
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,login,2026-01-11 14:06:34,26.79,Heidiberg,mobile
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,view,2026-05-04 20:41:16,6.64,Garciatown,tablet
+14296c07-f26b-4776-913e-4de2e0c53cb8,view,2026-04-22 11:19:59,1.6,Taylormouth,mobile
+759cde66-bacf-43d0-8b1f-9163ce9ff57f,view,2026-03-08 03:48:17,4.09,North Johnny,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,click,2026-06-17 07:55:12,28.51,Wilsonland,desktop
+8dcdcd03-969b-4662-8562-8059568cc69b,view,2026-03-19 19:25:55,24.93,Joneston,tablet
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,purchase,2026-01-30 11:05:56,22.34,Port Anna,desktop
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,click,2026-02-28 23:58:34,22.58,East Davidchester,tablet
+9132b63e-f162-47e4-a9c3-49e03602f8ac,view,2026-04-28 17:38:42,18.84,Port Alexandra,desktop
+81f76d1c-2dbc-4134-830f-f46e8026695f,login,2026-03-29 11:32:58,21.43,Evansshire,mobile
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,click,2026-03-25 06:29:30,9.66,Ashleyton,tablet
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,purchase,2026-04-29 09:05:09,4.61,Port Jaredborough,desktop
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,purchase,2026-02-21 09:20:25,21.22,East Johnside,mobile
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,view,2026-01-15 13:49:39,9.99,North Ricky,desktop
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,login,2026-05-14 20:42:08,6.28,Carterbury,desktop
+f143262f-dc5c-4eed-8da0-365bf89897b9,login,2026-02-25 22:39:57,25.72,Jacquelinemouth,tablet
+405cacec-8774-49a9-b7d2-1e02ff01cf99,view,2026-01-14 19:43:18,0.28,West Kristin,desktop
+24933b83-7577-40a9-a491-f0b2ea1fca65,view,2026-05-02 08:58:53,25.62,South Danny,desktop
+885f6e66-c2b6-42c5-ba5d-310011b7e948,purchase,2026-02-13 15:41:16,14.7,West Margaret,desktop
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,view,2026-01-14 20:47:38,0.97,East Laurashire,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,view,2026-06-28 21:04:06,21.75,Scottmouth,desktop
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,login,2026-05-14 17:28:19,27.22,Hollyview,tablet
+edcd465e-3638-4821-b6e0-7cc06c52c49f,login,2026-04-08 04:22:09,2.61,Kimton,desktop
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,view,2026-06-22 17:00:39,5.53,Navarroview,desktop
+405cacec-8774-49a9-b7d2-1e02ff01cf99,click,2026-01-06 00:32:20,6.43,East Suzanneshire,desktop
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,view,2026-04-25 00:11:28,8.42,Port Emilyview,desktop
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,login,2026-04-22 21:30:20,14.16,Port Katelynfort,tablet
+a8e56e0c-20de-435d-a031-d750c40db9b4,login,2026-04-11 18:32:48,30.0,Moonburgh,desktop
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,login,2026-04-24 15:50:01,23.46,Waltersfort,tablet
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,login,2026-01-18 17:13:13,28.49,Baileymouth,mobile
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,purchase,2026-03-04 08:14:23,7.23,Port Eugenechester,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,login,2026-05-15 16:45:13,16.96,Robertsfurt,mobile
+5fb8d16c-2720-497d-b2eb-d6899be578c7,click,2026-06-07 23:29:33,23.03,South Christopherview,mobile
+1064005c-3985-43cf-bf76-be1d1efa2197,login,2026-03-04 18:33:54,23.36,Port Richardhaven,mobile
+beb79919-3f22-4af8-a3be-d01d43cf2fde,login,2026-06-10 04:26:21,17.4,Lake Mollymouth,desktop
+b09b2a5c-badc-432a-8159-0f538a0f4efb,view,2026-03-22 05:52:23,11.96,East Aprilfort,tablet
+ab9099a4-35a2-40ae-9af3-05535ec42e08,login,2026-05-02 10:36:57,17.8,Wolfborough,tablet
+5304317f-af42-412f-b838-b3268e944239,login,2026-02-21 20:34:20,20.95,West Samuel,desktop
+1825bc54-30be-445f-a835-14f2ceb81f9d,login,2026-05-16 14:04:51,23.91,Martinezbury,tablet
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,click,2026-05-18 19:49:39,16.03,West Andrea,tablet
+988c24c9-61b1-4d22-a280-1c4510435a10,login,2026-04-18 05:40:41,15.23,Davisville,desktop
+23b8c1e9-3924-46de-beb1-3b9046685257,view,2026-03-31 14:30:10,24.69,Lake Marilynfort,mobile
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,click,2026-07-01 02:28:41,19.1,Williamview,desktop
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,purchase,2026-03-22 16:19:31,13.12,Bairdbury,tablet
+14296c07-f26b-4776-913e-4de2e0c53cb8,click,2026-03-30 16:46:45,18.52,South James,tablet
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,view,2026-04-27 09:18:07,14.0,Port Chad,tablet
+5f987c71-a65e-488e-abf3-ad39fec21bbe,click,2026-05-31 00:55:37,9.74,Morganhaven,mobile
+371ecd7b-27cd-4130-8722-9389571aa876,click,2026-02-21 21:06:53,26.46,West Jessicashire,mobile
+134c6c92-ec5b-427c-9fde-4fbf3ff350bf,view,2026-04-23 14:38:19,17.14,Grimesmouth,tablet
+405cacec-8774-49a9-b7d2-1e02ff01cf99,click,2026-04-15 13:58:02,0.96,Reedside,desktop
+7412b293-4729-4739-a14f-f3d719db3ad0,view,2026-05-29 03:14:39,6.44,Gibsonmouth,desktop
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,click,2026-06-18 20:38:15,26.42,Lake John,tablet
+9132b63e-f162-47e4-a9c3-49e03602f8ac,login,2026-03-16 08:46:24,15.55,Port Kimberly,mobile
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,purchase,2026-01-09 11:24:40,21.63,Juliefurt,desktop
+9b49bd26-df57-459a-8715-a10343dac043,purchase,2026-03-16 23:15:26,20.75,South Tammie,tablet
+0f844fef-1931-49ee-a56c-0941fbf24050,view,2026-01-25 12:21:00,13.5,Mollymouth,mobile
+371ecd7b-27cd-4130-8722-9389571aa876,click,2026-01-20 08:41:24,6.73,Smithberg,tablet
+5304317f-af42-412f-b838-b3268e944239,click,2026-03-21 14:38:19,19.95,North Terrance,desktop
+f4188f3f-8a14-4e62-a95b-4715c333e861,click,2026-02-21 11:05:44,12.82,Cindyfurt,tablet
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,click,2026-05-07 04:27:29,10.62,Port Markside,desktop
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,click,2026-03-15 18:58:19,7.62,Courtneyfort,mobile
+ccf3a171-56dc-4907-ba6c-34ab6712303a,purchase,2026-06-19 09:35:58,9.53,New Caseyport,tablet
+885f6e66-c2b6-42c5-ba5d-310011b7e948,purchase,2026-02-14 04:09:46,5.83,South Tiffanyville,tablet
+eb2263dd-87c5-421e-ac24-a3c5c754108f,click,2026-03-28 03:41:30,21.77,Lake Kevin,tablet
+7394988f-847f-49b4-a64d-1bcb702753a1,click,2026-01-06 14:54:14,29.42,West Lauraport,mobile
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,purchase,2026-03-11 14:33:36,10.89,Ryanbury,desktop
+23b8c1e9-3924-46de-beb1-3b9046685257,purchase,2026-04-14 03:24:52,8.3,Knightburgh,mobile
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,click,2026-02-03 00:10:52,20.95,North Chelsea,mobile
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,view,2026-03-16 06:47:08,3.17,South Roberta,mobile
+b09b2a5c-badc-432a-8159-0f538a0f4efb,click,2026-01-28 18:58:36,14.13,South Dana,desktop
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,purchase,2026-03-31 05:45:13,28.97,Elizabethmouth,desktop
+eb2263dd-87c5-421e-ac24-a3c5c754108f,login,2026-06-24 23:56:25,24.68,Ericaburgh,desktop
+7d154385-52fb-443b-9954-6eb400257ad1,login,2026-01-15 08:13:17,17.35,Landryshire,tablet
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,purchase,2026-02-28 02:09:35,4.56,Vaughnmouth,tablet
+24933b83-7577-40a9-a491-f0b2ea1fca65,login,2026-06-14 03:24:06,29.82,Jamesfurt,mobile
+9b49bd26-df57-459a-8715-a10343dac043,view,2026-06-15 16:49:53,18.23,Rodriguezfurt,tablet
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,view,2026-04-22 01:21:10,13.57,Baileyport,desktop
+24933b83-7577-40a9-a491-f0b2ea1fca65,view,2026-01-05 06:14:45,9.23,Hillshire,tablet
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,login,2026-06-17 23:30:22,28.43,New Julieport,mobile
+0f1259e0-a18f-46b6-b535-106e122c9a56,purchase,2026-05-31 15:12:53,8.01,New Laurie,mobile
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,purchase,2026-02-12 12:38:06,5.3,New John,mobile
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,login,2026-05-27 17:14:43,12.31,Lake Colton,tablet
+7394988f-847f-49b4-a64d-1bcb702753a1,view,2026-05-02 20:10:00,8.81,West Kristinaton,mobile
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,click,2026-04-23 13:00:34,21.12,Jessicaland,desktop
+c241330b-01a9-471f-9e8a-774bcf36d58b,purchase,2026-06-26 15:10:22,27.72,Markchester,tablet
+5f987c71-a65e-488e-abf3-ad39fec21bbe,purchase,2026-02-04 02:32:31,12.81,East Kristin,tablet
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,purchase,2026-06-20 04:36:08,27.26,Alyssaview,mobile
+c241330b-01a9-471f-9e8a-774bcf36d58b,login,2026-06-11 06:16:58,5.06,West Robin,desktop
+7394988f-847f-49b4-a64d-1bcb702753a1,click,2026-04-04 13:34:25,13.23,Juliemouth,desktop
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,click,2026-06-06 03:59:43,21.02,South Sydneyberg,desktop
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,view,2026-05-27 10:36:02,13.19,Port Erica,tablet
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,view,2026-05-11 22:57:38,22.06,Coffeyside,tablet
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,login,2026-03-13 00:38:07,2.83,Port Ralphview,tablet
+b09b2a5c-badc-432a-8159-0f538a0f4efb,login,2026-04-15 04:36:29,29.99,South Miguelview,tablet
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,login,2026-04-24 12:14:50,22.92,Carsonstad,mobile
+f4188f3f-8a14-4e62-a95b-4715c333e861,view,2026-01-22 00:55:45,27.49,South Angel,mobile
+66245bfa-4fcc-439a-b683-d2e6337ea2df,view,2026-06-21 16:49:58,19.08,Rosebury,desktop
+371ecd7b-27cd-4130-8722-9389571aa876,view,2026-05-06 18:16:43,10.5,Lake Madisonport,desktop
+956269f0-e5d7-4875-adad-d6c795a76d79,login,2026-05-07 01:40:30,25.75,Wilsonton,desktop
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,view,2026-01-08 05:25:15,8.72,Wendyville,desktop
+db20a56e-dc81-4fe7-8eda-8bbb71710434,login,2026-01-19 20:56:51,13.7,New Derek,desktop
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,click,2026-03-30 02:07:59,3.57,Ellenside,desktop
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,login,2026-03-23 09:16:20,19.76,South Diana,tablet
+5fb8d16c-2720-497d-b2eb-d6899be578c7,view,2026-06-11 21:17:28,1.72,Gilbertview,tablet
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,view,2026-01-07 08:28:08,18.8,Jeffmouth,mobile
+aefcfad8-efc8-4849-b3aa-7efe4458a885,click,2026-02-15 20:21:52,16.52,Corystad,desktop
+81f76d1c-2dbc-4134-830f-f46e8026695f,view,2026-04-16 17:23:41,3.73,Bruceview,tablet
+1064005c-3985-43cf-bf76-be1d1efa2197,purchase,2026-02-06 20:34:19,21.32,Port Madisonland,desktop
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,login,2026-05-09 16:43:34,16.61,Lake Danielle,mobile
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,login,2026-01-05 03:31:58,13.9,Port Matthewberg,mobile
+839fbc50-1223-4513-9496-f63cdc1110c1,purchase,2026-06-02 19:35:01,15.0,North Maria,tablet
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,click,2026-04-18 14:47:43,12.52,New Jason,desktop
+f4188f3f-8a14-4e62-a95b-4715c333e861,purchase,2026-06-18 21:04:28,13.76,West Kim,mobile
+f143262f-dc5c-4eed-8da0-365bf89897b9,purchase,2026-06-03 03:20:46,27.66,West Micheleberg,tablet
+766ecb15-474e-4c19-aef9-12766c006f61,purchase,2026-01-26 05:48:26,25.93,Laurenville,desktop
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,view,2026-05-09 08:45:06,10.26,East Alexisbury,tablet
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,login,2026-04-25 08:15:12,8.56,Alfredview,desktop
+5f987c71-a65e-488e-abf3-ad39fec21bbe,view,2026-01-11 04:11:49,25.97,Lake Robert,desktop
+885f6e66-c2b6-42c5-ba5d-310011b7e948,view,2026-01-23 01:38:38,10.42,South Shanestad,tablet
+db20a56e-dc81-4fe7-8eda-8bbb71710434,view,2026-04-10 15:51:44,13.71,South Williamton,desktop
+29a3b2e9-5d65-4441-9588-42dea2bc372f,purchase,2026-05-22 05:11:52,17.2,Stephentown,mobile
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,view,2026-01-12 19:28:00,1.41,Boonechester,tablet
+f4188f3f-8a14-4e62-a95b-4715c333e861,view,2026-05-14 05:26:45,11.64,South Jennifermouth,tablet
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,purchase,2026-01-15 06:29:29,14.91,West Charleneland,mobile
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,click,2026-01-25 12:05:43,26.1,Claudiashire,desktop
+1a2a73ed-562b-4f79-8374-59eef50bea63,view,2026-04-17 11:31:34,0.56,Oscarhaven,mobile
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,purchase,2026-02-27 06:19:23,2.34,Wagnerchester,desktop
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,view,2026-01-20 06:12:18,19.53,Port Dianaside,desktop
+7914c120-c8dc-419f-be35-11287900f7f9,view,2026-05-20 23:21:26,28.63,South Shannon,tablet
+0f844fef-1931-49ee-a56c-0941fbf24050,view,2026-02-14 08:51:26,26.18,Morganmouth,mobile
+01d74256-3860-4ab6-96a4-02f23ae8cc93,login,2026-03-19 10:13:02,7.12,Blairmouth,tablet
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,purchase,2026-03-24 20:51:51,22.43,Elizabethstad,desktop
+1a2a73ed-562b-4f79-8374-59eef50bea63,login,2026-01-30 15:20:56,13.37,Jonesland,tablet
+24933b83-7577-40a9-a491-f0b2ea1fca65,login,2026-01-19 02:29:01,1.48,Davisstad,mobile
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,click,2026-06-07 15:07:08,11.31,New Brian,mobile
+5304317f-af42-412f-b838-b3268e944239,view,2026-04-20 01:10:56,17.02,Elizabethchester,mobile
+fc377a4c-4a15-444d-85e7-ce8a3a578a8e,purchase,2026-03-10 15:53:11,2.46,Parrishton,desktop
+01d74256-3860-4ab6-96a4-02f23ae8cc93,purchase,2026-02-25 20:27:00,14.98,Michaelshire,tablet
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,purchase,2026-04-09 12:42:49,13.89,East Diane,desktop
+81f631d4-a392-41a7-9777-a4774c66e0a8,click,2026-02-13 13:03:24,20.04,West Meganstad,desktop
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,purchase,2026-01-23 07:24:15,2.31,Audreychester,desktop
+5f987c71-a65e-488e-abf3-ad39fec21bbe,click,2026-06-14 02:42:30,19.2,New Sarahview,desktop
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,click,2026-01-06 14:55:53,13.76,West Jacqueline,desktop
+ab9099a4-35a2-40ae-9af3-05535ec42e08,view,2026-03-01 23:58:22,25.61,Michaelburgh,mobile
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,view,2026-06-18 21:51:14,17.2,New Diane,tablet
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,click,2026-01-14 12:17:29,0.76,Lake Cynthia,tablet
+1d53434b-b881-49b9-ae27-0da702f06b90,click,2026-01-06 22:52:20,0.34,Lake Alyssafurt,tablet
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,login,2026-03-23 12:33:40,27.33,Petersonstad,tablet
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,click,2026-03-02 12:20:07,23.29,Kimberlyshire,mobile
+1064005c-3985-43cf-bf76-be1d1efa2197,click,2026-04-26 18:36:15,6.65,North Ericton,mobile
+01d74256-3860-4ab6-96a4-02f23ae8cc93,click,2026-05-11 20:55:18,20.37,West Scottchester,tablet
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,purchase,2026-04-05 07:20:51,18.88,Perryborough,tablet
+839fbc50-1223-4513-9496-f63cdc1110c1,login,2026-05-27 14:17:24,9.34,West Russellport,desktop
+17fc695a-07a0-4a6e-8822-e8f36c031199,click,2026-05-12 16:43:28,22.0,Roseport,mobile
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,click,2026-01-09 19:39:36,22.45,South Tracey,mobile
+ab9099a4-35a2-40ae-9af3-05535ec42e08,purchase,2026-01-11 15:18:08,23.62,East Kevinborough,desktop
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,click,2026-05-30 00:06:28,24.93,Port Jonathan,desktop
+eb2263dd-87c5-421e-ac24-a3c5c754108f,click,2026-03-05 17:09:39,22.42,North Tylerchester,desktop
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,view,2026-02-04 02:47:49,28.89,South Amanda,mobile
+134c6c92-ec5b-427c-9fde-4fbf3ff350bf,purchase,2026-02-14 16:23:37,25.82,Charleston,tablet
+7914c120-c8dc-419f-be35-11287900f7f9,view,2026-03-26 16:55:50,29.02,South Samanthamouth,tablet
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,login,2026-04-22 19:13:55,23.74,Berrychester,mobile
+ce177b4e-0837-48a3-9261-a7ab3aa2e4f9,login,2026-02-26 05:14:19,13.7,South Andrewmouth,tablet
+766ecb15-474e-4c19-aef9-12766c006f61,click,2026-02-03 08:59:13,17.58,Collierstad,tablet
+988c24c9-61b1-4d22-a280-1c4510435a10,login,2026-01-18 02:42:54,20.28,Richardbury,desktop
+972a8469-1641-4f82-8b9d-2434e465e150,click,2026-03-26 14:23:59,27.47,Warrenfurt,mobile
+839fbc50-1223-4513-9496-f63cdc1110c1,login,2026-06-19 00:56:16,19.1,Juliebury,desktop
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,click,2026-03-06 16:12:44,19.51,North William,mobile
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,login,2026-01-23 03:24:09,28.39,Port Michael,desktop
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,login,2026-05-22 05:49:56,3.01,East Curtis,tablet
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,view,2026-02-19 16:53:54,13.66,East Carrie,tablet
+766ecb15-474e-4c19-aef9-12766c006f61,view,2026-05-28 14:51:36,17.66,East Stephaniefort,tablet
+3139d32c-93cd-49bf-9c94-1cf0dc98d2c1,view,2026-04-01 02:10:40,19.68,Maldonadoshire,desktop
+8dcdcd03-969b-4662-8562-8059568cc69b,view,2026-05-05 20:33:32,28.18,Michellemouth,desktop
+17fc695a-07a0-4a6e-8822-e8f36c031199,click,2026-01-30 07:30:44,6.6,Jonesmouth,desktop
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,click,2026-05-03 14:28:04,3.07,Laurashire,tablet
+988c24c9-61b1-4d22-a280-1c4510435a10,click,2026-01-11 21:46:51,1.91,Williamport,desktop
+29a3b2e9-5d65-4441-9588-42dea2bc372f,login,2026-03-31 15:52:33,28.48,Johnsonstad,desktop
+371ecd7b-27cd-4130-8722-9389571aa876,purchase,2026-06-11 11:59:14,19.29,Chaseland,tablet
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,login,2026-04-30 10:08:48,23.63,Fordside,mobile
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,purchase,2026-06-03 18:08:18,2.15,South Reginashire,tablet
+aefcfad8-efc8-4849-b3aa-7efe4458a885,purchase,2026-05-07 13:46:57,24.41,West Cassidy,mobile
+ff50bde4-3825-47b8-9cab-cc97663f1c97,purchase,2026-04-08 08:32:27,23.68,North Shannon,tablet
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,click,2026-06-07 11:22:45,25.77,Toniland,mobile
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,click,2026-04-08 23:22:07,23.98,North John,mobile
+b92da22b-21df-406f-8a0b-3c3336d8393a,login,2026-03-27 00:06:05,4.04,Warrenburgh,desktop
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,click,2026-03-12 15:53:14,0.57,Samanthafurt,desktop
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,purchase,2026-03-21 09:00:12,22.28,Erikaton,tablet
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,login,2026-06-03 06:03:50,14.34,Cameronville,desktop
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,login,2026-04-19 08:17:49,13.61,Mitchellberg,mobile
+8dcdcd03-969b-4662-8562-8059568cc69b,login,2026-03-06 17:34:46,21.84,New Elizabethstad,tablet
+14296c07-f26b-4776-913e-4de2e0c53cb8,click,2026-03-02 05:47:04,13.8,Andersonland,mobile
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,view,2026-03-02 02:45:22,25.43,Schneidermouth,desktop
+1825bc54-30be-445f-a835-14f2ceb81f9d,login,2026-06-07 21:42:56,14.76,Lake Jacqueline,desktop
+c241330b-01a9-471f-9e8a-774bcf36d58b,login,2026-05-24 10:56:22,9.73,Lake Ellenhaven,mobile
+47378190-96da-4dac-b2ff-5d2a386ecbe0,purchase,2026-03-12 06:14:28,8.32,West Kyleborough,tablet
+66245bfa-4fcc-439a-b683-d2e6337ea2df,click,2026-03-08 08:35:17,11.49,Leeberg,tablet
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,click,2026-01-31 02:05:48,13.67,West Meganville,tablet
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,login,2026-04-09 14:00:19,23.81,Lake Matthewberg,mobile
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,purchase,2026-04-26 23:22:12,12.96,Mooreburgh,mobile
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,click,2026-06-11 10:20:55,24.84,Lake Samuel,desktop
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,login,2026-03-21 18:44:23,9.45,Ericabury,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,click,2026-03-28 06:06:57,11.29,Karenmouth,mobile
+1825bc54-30be-445f-a835-14f2ceb81f9d,view,2026-02-15 10:31:57,2.11,West Tammy,mobile
+371ecd7b-27cd-4130-8722-9389571aa876,view,2026-06-02 07:25:48,2.99,Mckeeborough,tablet
+988c24c9-61b1-4d22-a280-1c4510435a10,purchase,2026-03-13 10:15:47,16.74,Murrayport,tablet
+9b49bd26-df57-459a-8715-a10343dac043,click,2026-06-01 02:19:15,20.13,Shawchester,desktop
+28f49481-a0a0-4dc4-a720-9bdf1c11f735,view,2026-02-01 11:14:44,26.06,Port Cassandra,tablet
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,click,2026-06-19 12:29:01,18.05,Brettfort,desktop
+5be6128e-18c2-4797-a142-ea7d17be3111,purchase,2026-06-19 17:40:48,4.73,Angelaville,desktop
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,login,2026-05-19 03:22:07,10.57,West Christopherburgh,tablet
+988c24c9-61b1-4d22-a280-1c4510435a10,login,2026-02-22 23:17:58,22.9,Whiteheadberg,tablet
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,view,2026-06-11 08:57:30,25.37,Davisbury,tablet
+8dcdcd03-969b-4662-8562-8059568cc69b,login,2026-06-08 14:06:46,18.31,Wilkersontown,tablet
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,click,2026-03-22 13:33:35,0.97,South Waynebury,desktop
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,click,2026-03-16 23:39:52,27.65,West Jeffreymouth,desktop
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,purchase,2026-06-30 17:57:47,26.11,Port Jennifermouth,tablet
+b92da22b-21df-406f-8a0b-3c3336d8393a,view,2026-06-03 16:06:03,2.18,East Benjamin,tablet
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,login,2026-06-28 03:22:33,2.84,Hortonberg,tablet
+a28defe3-9bf0-4273-9247-6f57a5e5a5ab,view,2026-05-28 08:27:21,12.65,Westtown,desktop
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,click,2026-06-25 21:36:06,9.42,North Jonathanberg,desktop
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,login,2026-04-17 13:36:47,26.51,Rodriguezport,mobile
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,login,2026-02-16 03:29:01,20.25,Davidbury,desktop
+81f76d1c-2dbc-4134-830f-f46e8026695f,view,2026-03-23 12:31:43,14.62,Brownfort,desktop
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,click,2026-04-26 21:00:19,6.55,Lake Zacharybury,tablet
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,click,2026-05-20 12:39:33,12.95,West Ruben,desktop
+7914c120-c8dc-419f-be35-11287900f7f9,view,2026-04-30 09:13:13,15.86,Johnchester,desktop
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,purchase,2026-02-06 08:56:45,11.92,New Theresaland,tablet
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,login,2026-04-13 03:36:52,6.21,South Morganton,mobile
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,purchase,2026-05-04 10:26:26,22.95,Zavalaview,desktop
+956269f0-e5d7-4875-adad-d6c795a76d79,login,2026-05-26 02:44:51,0.33,West Kristinastad,tablet
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,purchase,2026-02-16 19:43:41,3.96,Port Bonniemouth,tablet
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,purchase,2026-01-26 21:44:01,15.06,West Amyburgh,tablet
+28f49481-a0a0-4dc4-a720-9bdf1c11f735,login,2026-06-11 05:52:05,11.97,Pollardfort,tablet
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,view,2026-05-03 16:06:08,0.66,Port Dennis,mobile
+bf3c4c06-4343-48bc-89fa-6a688fb5d27b,view,2026-05-20 01:00:42,17.24,Johnsonborough,tablet
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,view,2026-01-09 12:09:07,8.76,North Leslie,desktop
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,click,2026-03-02 05:03:30,5.24,Haysside,tablet
+81f631d4-a392-41a7-9777-a4774c66e0a8,click,2026-04-02 22:12:10,2.74,Benjaminborough,mobile
+5304317f-af42-412f-b838-b3268e944239,view,2026-02-25 13:22:24,17.71,Michelleton,tablet
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,view,2026-06-18 02:54:44,26.13,Joshuastad,tablet
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,purchase,2026-03-26 20:20:27,10.06,Paulfurt,mobile
+c241330b-01a9-471f-9e8a-774bcf36d58b,login,2026-03-07 20:01:30,15.97,South Heather,mobile
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,click,2026-03-13 07:57:38,10.6,Lauriechester,tablet
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,purchase,2026-01-16 07:49:35,3.17,Morrisonburgh,desktop
+ab9099a4-35a2-40ae-9af3-05535ec42e08,purchase,2026-04-16 22:05:41,18.11,Manuelland,tablet
+c241330b-01a9-471f-9e8a-774bcf36d58b,purchase,2026-03-05 16:13:03,28.54,Kirkchester,tablet
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,view,2026-02-02 08:37:15,22.66,Bellton,tablet
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,click,2026-05-22 03:12:02,25.94,Christinachester,tablet
+bf3c4c06-4343-48bc-89fa-6a688fb5d27b,purchase,2026-02-23 07:31:14,13.25,North Emilyfurt,desktop
+81f76d1c-2dbc-4134-830f-f46e8026695f,click,2026-03-12 13:09:09,23.91,North Douglas,tablet
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,click,2026-04-28 23:29:41,15.27,Johnsonland,desktop
+5fb8d16c-2720-497d-b2eb-d6899be578c7,view,2026-02-15 19:49:05,1.22,Michaelshire,desktop
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,login,2026-01-07 06:55:35,19.38,Lake Shannon,mobile
+8dcdcd03-969b-4662-8562-8059568cc69b,view,2026-03-14 00:49:11,13.94,Scottland,tablet
+23e2fcb4-72d8-467d-894a-05e430b187ef,login,2026-04-22 10:40:09,13.55,New Michael,tablet
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,purchase,2026-03-03 01:08:32,9.71,Johnville,desktop
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,purchase,2026-01-06 00:45:53,28.74,South April,desktop
+5be6128e-18c2-4797-a142-ea7d17be3111,click,2026-06-27 09:24:59,29.47,West Kimberlymouth,mobile
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,purchase,2026-02-11 15:58:14,1.27,Heatherfort,tablet
+81f76d1c-2dbc-4134-830f-f46e8026695f,view,2026-02-08 20:53:55,15.77,East Melissamouth,tablet
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,click,2026-02-03 12:38:13,11.25,Osbornmouth,desktop
+f143262f-dc5c-4eed-8da0-365bf89897b9,view,2026-05-10 16:21:32,23.26,Jennaside,tablet
+7394988f-847f-49b4-a64d-1bcb702753a1,login,2026-04-16 06:42:06,23.7,Patriciaburgh,tablet
+ff50bde4-3825-47b8-9cab-cc97663f1c97,login,2026-05-19 05:16:15,9.96,Port Michael,tablet
+7914c120-c8dc-419f-be35-11287900f7f9,view,2026-02-13 13:02:30,8.6,East Laurabury,tablet
+b92da22b-21df-406f-8a0b-3c3336d8393a,purchase,2026-06-03 11:24:19,10.07,Johnsonside,tablet
+b92da22b-21df-406f-8a0b-3c3336d8393a,purchase,2026-04-22 03:00:21,27.51,Tannerside,desktop
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,view,2026-01-26 04:46:39,3.96,North Kylefort,tablet
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,click,2026-04-13 01:55:09,16.81,Hammondshire,tablet
+ff50bde4-3825-47b8-9cab-cc97663f1c97,purchase,2026-01-15 07:42:11,20.14,West Dawn,tablet
+1825bc54-30be-445f-a835-14f2ceb81f9d,login,2026-03-29 09:01:59,19.42,Frazierstad,desktop
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,click,2026-01-25 22:04:57,0.65,Port Tammy,desktop
+7412b293-4729-4739-a14f-f3d719db3ad0,purchase,2026-03-26 00:08:50,10.32,Port Davidberg,desktop
+29a3b2e9-5d65-4441-9588-42dea2bc372f,purchase,2026-03-01 01:19:23,30.0,East Marcus,mobile
+c241330b-01a9-471f-9e8a-774bcf36d58b,click,2026-05-18 17:43:38,25.35,West Stacey,mobile
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,login,2026-04-11 18:14:20,19.89,Meghanview,tablet
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,view,2026-02-08 02:49:59,4.71,Davidport,mobile
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,purchase,2026-04-30 07:26:35,21.66,New Danielleshire,mobile
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,click,2026-04-23 18:00:31,20.32,East Donna,mobile
+81f76d1c-2dbc-4134-830f-f46e8026695f,click,2026-05-20 22:23:31,22.6,Meganshire,desktop
+451b4cf3-6123-4df7-b656-af7229d4beef,purchase,2026-01-08 23:58:45,9.35,North Brandonshire,desktop
+29a3b2e9-5d65-4441-9588-42dea2bc372f,click,2026-02-21 09:23:09,20.38,Port Ashley,tablet
+81f76d1c-2dbc-4134-830f-f46e8026695f,view,2026-05-01 00:35:38,23.11,South Pamelaside,desktop
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,view,2026-02-26 05:58:03,28.99,Timothyfurt,mobile
+1064005c-3985-43cf-bf76-be1d1efa2197,purchase,2026-02-27 18:08:32,26.2,Joneston,mobile
+839fbc50-1223-4513-9496-f63cdc1110c1,view,2026-01-31 16:42:29,26.24,Perrymouth,tablet
+5be6128e-18c2-4797-a142-ea7d17be3111,login,2026-02-09 14:48:58,8.62,Catherinemouth,mobile
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,view,2026-06-17 06:48:41,27.17,Jessicastad,mobile
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,login,2026-03-19 10:09:14,28.4,Port Mitchell,mobile
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,click,2026-04-20 01:29:03,27.92,West Johnville,desktop
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,view,2026-02-21 22:30:30,15.11,Wrightville,mobile
+f143262f-dc5c-4eed-8da0-365bf89897b9,login,2026-01-10 19:50:15,11.31,Soniachester,mobile
+bf3c4c06-4343-48bc-89fa-6a688fb5d27b,login,2026-02-18 05:01:24,25.19,Port Mark,tablet
+ff50bde4-3825-47b8-9cab-cc97663f1c97,purchase,2026-04-23 04:13:00,4.21,Jamesburgh,desktop
+f4188f3f-8a14-4e62-a95b-4715c333e861,purchase,2026-04-07 18:05:08,22.79,Jimenezport,desktop
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,login,2026-04-07 13:54:48,27.19,North Sierrahaven,mobile
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,purchase,2026-03-30 18:50:57,25.07,East Brandy,tablet
+310c0c00-3fa7-4104-9bf9-0e27dc96925e,view,2026-01-10 10:45:48,3.42,West Troyfort,desktop
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,click,2026-02-25 11:41:02,3.74,Port Danielberg,mobile
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,view,2026-06-21 08:32:30,1.98,Jessicafurt,desktop
+7394988f-847f-49b4-a64d-1bcb702753a1,login,2026-03-13 01:23:30,19.0,South Brettside,tablet
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,purchase,2026-02-07 19:09:34,8.81,Angelaland,mobile
+8dcdcd03-969b-4662-8562-8059568cc69b,click,2026-03-17 00:30:57,7.29,Duranview,desktop
+7412b293-4729-4739-a14f-f3d719db3ad0,login,2026-06-10 06:13:46,15.75,East Theresafurt,desktop
+47378190-96da-4dac-b2ff-5d2a386ecbe0,login,2026-03-14 11:13:49,11.77,Angelastad,desktop
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,view,2026-05-27 14:23:33,29.43,East Carrie,desktop
+766ecb15-474e-4c19-aef9-12766c006f61,login,2026-03-19 22:35:57,10.78,North Benjaminmouth,mobile
+dc713d96-0c0f-4195-817a-f08a1745d6d8,purchase,2026-06-06 02:45:08,22.01,Stoneberg,tablet
+5be6128e-18c2-4797-a142-ea7d17be3111,click,2026-04-28 17:22:43,4.09,West Sarah,desktop
+a8e56e0c-20de-435d-a031-d750c40db9b4,click,2026-03-03 20:27:27,24.42,South Vicki,mobile
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,view,2026-05-24 13:28:40,29.43,Brittneyhaven,desktop
+0f1259e0-a18f-46b6-b535-106e122c9a56,purchase,2026-06-10 20:06:29,24.36,Ericksonport,mobile
+0f844fef-1931-49ee-a56c-0941fbf24050,view,2026-04-03 05:09:35,1.21,West Markville,mobile
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,purchase,2026-03-22 21:13:06,26.59,Lauratown,desktop
+beb79919-3f22-4af8-a3be-d01d43cf2fde,view,2026-04-26 21:48:01,29.67,Bakershire,tablet
+f4188f3f-8a14-4e62-a95b-4715c333e861,click,2026-04-23 03:58:17,1.19,Lake Brett,tablet
+29a3b2e9-5d65-4441-9588-42dea2bc372f,click,2026-04-04 07:03:13,10.77,New Cristina,mobile
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,click,2026-05-01 08:10:41,8.27,Hernandezbury,desktop
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,view,2026-01-07 03:07:45,22.32,East Andrewmouth,desktop
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,purchase,2026-03-23 07:39:27,14.94,South Hannah,desktop
+988c24c9-61b1-4d22-a280-1c4510435a10,click,2026-03-21 16:29:50,24.05,Salaston,tablet
+b8db0672-f42d-47cc-80d4-af5974273ca3,login,2026-05-18 01:09:03,12.98,New Jared,mobile
+a8e56e0c-20de-435d-a031-d750c40db9b4,click,2026-03-05 02:50:26,9.7,Foxmouth,mobile
+956269f0-e5d7-4875-adad-d6c795a76d79,click,2026-02-03 15:05:18,9.26,Barrmouth,tablet
+0f844fef-1931-49ee-a56c-0941fbf24050,view,2026-04-17 01:49:03,5.08,Ericaview,desktop
+dc713d96-0c0f-4195-817a-f08a1745d6d8,view,2026-04-29 11:09:46,1.37,Leebury,desktop
+8dcdcd03-969b-4662-8562-8059568cc69b,view,2026-02-24 04:15:50,8.31,Jeffreyport,mobile
+c241330b-01a9-471f-9e8a-774bcf36d58b,view,2026-05-30 17:55:57,10.96,Janetfort,tablet
+7914c120-c8dc-419f-be35-11287900f7f9,purchase,2026-03-03 13:31:01,28.59,Baileyview,mobile
+1064005c-3985-43cf-bf76-be1d1efa2197,view,2026-02-25 21:11:44,1.14,New Ericafurt,mobile
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,click,2026-06-23 22:32:46,10.93,Cardenasberg,tablet
+17fc695a-07a0-4a6e-8822-e8f36c031199,purchase,2026-02-26 09:36:26,20.4,West Stephanieland,desktop
+988c24c9-61b1-4d22-a280-1c4510435a10,view,2026-03-09 06:10:15,22.92,Douglasfort,tablet
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,click,2026-02-11 13:15:02,12.0,Port Amanda,tablet
+9132b63e-f162-47e4-a9c3-49e03602f8ac,purchase,2026-07-01 04:12:24,28.82,Derrickshire,mobile
+23e2fcb4-72d8-467d-894a-05e430b187ef,purchase,2026-02-16 11:08:06,15.02,North Elizabeth,desktop
+9b49bd26-df57-459a-8715-a10343dac043,login,2026-04-14 02:49:57,7.93,Lake Jesse,desktop
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,view,2026-01-20 10:57:22,6.52,Riverafort,tablet
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,view,2026-01-20 12:34:23,6.09,North Tamara,mobile
+c241330b-01a9-471f-9e8a-774bcf36d58b,view,2026-06-30 09:55:06,5.26,South Denise,tablet
+81f76d1c-2dbc-4134-830f-f46e8026695f,login,2026-06-21 00:06:52,24.33,Woodsborough,desktop
+93829b43-922f-415a-a1e3-db63ef7ddc76,click,2026-05-27 18:48:03,21.32,Manuelton,tablet
+a8e56e0c-20de-435d-a031-d750c40db9b4,click,2026-06-26 07:17:34,26.75,Lake Audreyside,mobile
+0f844fef-1931-49ee-a56c-0941fbf24050,purchase,2026-05-24 10:31:43,23.83,East Robertburgh,tablet
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,login,2026-07-01 08:23:41,29.56,Port Randyfort,mobile
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,view,2026-02-06 04:16:30,0.89,Nancytown,tablet
+b09b2a5c-badc-432a-8159-0f538a0f4efb,click,2026-02-27 22:36:30,14.08,West Justinside,tablet
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,login,2026-04-12 19:30:05,2.07,Smallberg,desktop
+0f844fef-1931-49ee-a56c-0941fbf24050,view,2026-06-15 06:13:33,15.82,Nelsonville,desktop
+b09b2a5c-badc-432a-8159-0f538a0f4efb,login,2026-03-06 05:05:58,3.85,Lake Stephen,desktop
+839fbc50-1223-4513-9496-f63cdc1110c1,login,2026-02-19 22:56:28,13.55,North Jill,tablet
+14296c07-f26b-4776-913e-4de2e0c53cb8,click,2026-06-03 13:14:39,3.94,Ashleyborough,tablet
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,purchase,2026-02-04 01:51:56,23.06,Wilcoxhaven,mobile
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,login,2026-03-05 16:14:56,24.96,South Elizabethburgh,tablet
+3139d32c-93cd-49bf-9c94-1cf0dc98d2c1,click,2026-01-28 07:17:55,5.02,Morrisbury,desktop
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,purchase,2026-01-02 07:49:50,10.45,Patrickmouth,tablet
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,login,2026-05-27 08:45:38,7.59,Stephanieport,tablet
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,click,2026-04-24 02:27:49,3.84,West Desireebury,desktop
+8dcdcd03-969b-4662-8562-8059568cc69b,login,2026-01-13 01:31:13,15.13,South Kurtfurt,mobile
+5f987c71-a65e-488e-abf3-ad39fec21bbe,purchase,2026-05-14 05:20:05,5.22,Hannahport,tablet
+ccf3a171-56dc-4907-ba6c-34ab6712303a,click,2026-03-13 08:52:43,25.29,East Susan,tablet
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,login,2026-04-03 20:29:21,2.53,South Julie,tablet
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,click,2026-04-28 14:56:53,19.57,Robertside,tablet
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,login,2026-06-27 05:56:30,14.99,Toddborough,tablet
+a8e56e0c-20de-435d-a031-d750c40db9b4,click,2026-05-28 22:31:23,19.29,Lake Karen,desktop
+eb2263dd-87c5-421e-ac24-a3c5c754108f,purchase,2026-06-19 13:06:15,24.16,New Seanstad,tablet
+c0398710-8976-4334-a281-7efdae849217,click,2026-01-16 03:59:06,13.66,North Mariahaven,tablet
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,purchase,2026-02-09 06:07:07,13.24,East Mark,desktop
+5fb8d16c-2720-497d-b2eb-d6899be578c7,purchase,2026-04-12 00:58:02,10.27,Wilsonborough,mobile
+bf3c4c06-4343-48bc-89fa-6a688fb5d27b,click,2026-05-20 05:04:47,22.05,Davishaven,desktop
+c0398710-8976-4334-a281-7efdae849217,purchase,2026-03-28 12:05:59,22.84,South Davidchester,tablet
+9b49bd26-df57-459a-8715-a10343dac043,login,2026-03-30 16:50:06,9.64,New Stevenport,desktop
+759cde66-bacf-43d0-8b1f-9163ce9ff57f,click,2026-05-21 10:43:46,13.54,South Jonathantown,mobile
+1a2a73ed-562b-4f79-8374-59eef50bea63,login,2026-05-25 19:42:02,8.78,New Charles,desktop
+8dcdcd03-969b-4662-8562-8059568cc69b,view,2026-03-24 06:34:22,7.52,Isabellaside,mobile
+956269f0-e5d7-4875-adad-d6c795a76d79,click,2026-01-12 16:48:41,5.78,South Anthonychester,mobile
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,view,2026-02-04 22:46:25,15.01,Port Darlene,desktop
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,login,2026-05-22 14:44:07,2.79,Brooksfurt,desktop
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,view,2026-03-29 02:20:04,29.0,Bennettside,mobile
+66245bfa-4fcc-439a-b683-d2e6337ea2df,click,2026-01-26 19:46:38,1.55,Davidside,desktop
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,view,2026-03-18 07:47:09,8.64,Lake Tiffany,mobile
+5be6128e-18c2-4797-a142-ea7d17be3111,view,2026-06-12 02:33:02,4.1,Port Andrewport,desktop
+310c0c00-3fa7-4104-9bf9-0e27dc96925e,click,2026-03-31 21:45:16,22.94,Patelbury,desktop
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,view,2026-02-18 01:29:22,1.63,Reedview,tablet
+29a3b2e9-5d65-4441-9588-42dea2bc372f,click,2026-02-06 14:22:57,16.64,North Lisachester,mobile
+f143262f-dc5c-4eed-8da0-365bf89897b9,view,2026-04-30 09:44:59,22.96,East Jamieville,desktop
+01d74256-3860-4ab6-96a4-02f23ae8cc93,login,2026-04-26 07:58:49,3.95,South Carlaton,mobile
+1d53434b-b881-49b9-ae27-0da702f06b90,click,2026-02-17 12:32:37,23.87,South Scottside,desktop
+9b49bd26-df57-459a-8715-a10343dac043,click,2026-02-12 04:32:52,22.67,East Williamport,mobile
+1064005c-3985-43cf-bf76-be1d1efa2197,view,2026-02-15 11:16:18,15.05,Barbaramouth,mobile
+17fc695a-07a0-4a6e-8822-e8f36c031199,purchase,2026-02-16 00:03:10,21.44,Nancyhaven,desktop
+14296c07-f26b-4776-913e-4de2e0c53cb8,view,2026-02-12 22:08:01,4.55,Turnerton,tablet
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,click,2026-04-19 02:29:40,27.95,Lake Erika,desktop
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,view,2026-04-18 22:27:06,29.72,Williamsstad,tablet
+24933b83-7577-40a9-a491-f0b2ea1fca65,click,2026-05-05 22:04:12,15.27,Floydmouth,tablet
+885f6e66-c2b6-42c5-ba5d-310011b7e948,view,2026-05-16 05:01:56,21.29,Russellport,desktop
+f4188f3f-8a14-4e62-a95b-4715c333e861,login,2026-03-15 02:25:53,11.11,Port Amanda,tablet
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,view,2026-02-16 18:59:35,17.55,West Meredith,tablet
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,login,2026-01-29 00:43:40,17.95,Melendezside,desktop
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,purchase,2026-03-22 03:12:59,21.67,Grantberg,tablet
+eb2263dd-87c5-421e-ac24-a3c5c754108f,purchase,2026-03-17 10:09:50,15.77,West James,tablet
+01d74256-3860-4ab6-96a4-02f23ae8cc93,view,2026-05-06 13:52:03,4.52,South Melanieland,tablet
+5304317f-af42-412f-b838-b3268e944239,login,2026-04-15 00:14:33,17.22,North Joseph,tablet
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,purchase,2026-05-11 19:32:19,0.67,Port Charlesshire,desktop
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,purchase,2026-05-21 15:30:25,12.45,South Jason,mobile
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,view,2026-06-26 03:04:45,26.2,Kevintown,tablet
+310c0c00-3fa7-4104-9bf9-0e27dc96925e,login,2026-02-11 03:05:44,21.2,Lake David,tablet
+aefcfad8-efc8-4849-b3aa-7efe4458a885,click,2026-05-27 11:26:09,29.94,Rochaborough,desktop
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,view,2026-03-19 00:26:21,9.48,New Marc,mobile
+81f631d4-a392-41a7-9777-a4774c66e0a8,click,2026-02-24 23:09:05,16.43,Owensstad,tablet
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,click,2026-03-01 21:21:07,18.34,Michaelfort,mobile
+5304317f-af42-412f-b838-b3268e944239,click,2026-04-01 11:44:10,16.79,Port Tinafort,mobile
+24933b83-7577-40a9-a491-f0b2ea1fca65,click,2026-05-28 21:26:53,21.18,Robinstad,tablet
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,view,2026-03-02 18:19:20,9.58,Williamsbury,desktop
+9b49bd26-df57-459a-8715-a10343dac043,click,2026-05-24 22:29:11,8.7,North Jose,tablet
+7914c120-c8dc-419f-be35-11287900f7f9,view,2026-04-24 09:47:09,26.88,Phillipsborough,desktop
+dc713d96-0c0f-4195-817a-f08a1745d6d8,purchase,2026-03-06 01:17:01,8.78,South Ashley,desktop
+0f844fef-1931-49ee-a56c-0941fbf24050,login,2026-02-17 17:11:05,10.46,Piercemouth,desktop
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,click,2026-02-19 23:13:46,22.45,Levyfort,mobile
+ab9099a4-35a2-40ae-9af3-05535ec42e08,click,2026-03-31 11:37:07,28.0,Lake Laura,tablet
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,purchase,2026-02-02 20:50:07,3.37,Lake Amy,tablet
+5f987c71-a65e-488e-abf3-ad39fec21bbe,purchase,2026-02-05 17:43:29,7.35,New Arthurland,tablet
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,purchase,2026-06-08 20:08:14,19.17,Port Adamberg,mobile
+1a2a73ed-562b-4f79-8374-59eef50bea63,view,2026-06-13 14:32:34,9.98,North Jasmine,desktop
+1a2a73ed-562b-4f79-8374-59eef50bea63,purchase,2026-01-02 18:36:08,0.25,New Stephen,tablet
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,view,2026-01-12 17:43:04,19.62,Hopkinstown,desktop
+eb2263dd-87c5-421e-ac24-a3c5c754108f,purchase,2026-01-02 06:48:56,22.7,Smithhaven,desktop
+956269f0-e5d7-4875-adad-d6c795a76d79,click,2026-05-21 05:39:43,19.41,Amandaport,mobile
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,purchase,2026-01-04 07:53:25,16.1,Drakeburgh,tablet
+17fc695a-07a0-4a6e-8822-e8f36c031199,purchase,2026-01-21 18:43:57,12.59,New Eduardoborough,mobile
+17fc695a-07a0-4a6e-8822-e8f36c031199,view,2026-05-01 08:23:17,23.66,Lisaview,mobile
+766ecb15-474e-4c19-aef9-12766c006f61,click,2026-06-04 08:40:18,26.31,Millerfurt,mobile
+24933b83-7577-40a9-a491-f0b2ea1fca65,login,2026-03-31 03:05:04,27.86,Lake Jeremiah,desktop
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,view,2026-05-13 19:51:54,29.67,Lake Victoriaton,tablet
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,view,2026-01-19 03:44:38,26.69,Grayside,mobile
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,view,2026-04-03 10:20:40,8.26,Lake Albertburgh,mobile
+ff50bde4-3825-47b8-9cab-cc97663f1c97,purchase,2026-01-17 01:20:42,21.96,Brucemouth,tablet
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,purchase,2026-04-20 21:04:58,0.52,New Samanthabury,desktop
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,purchase,2026-02-11 01:16:29,5.35,Nelsonland,tablet
+c0398710-8976-4334-a281-7efdae849217,view,2026-05-13 21:40:08,15.51,Rachelshire,mobile
+c0398710-8976-4334-a281-7efdae849217,login,2026-05-08 19:00:40,5.62,East Sarahmouth,mobile
+eb2263dd-87c5-421e-ac24-a3c5c754108f,click,2026-01-04 00:58:19,28.08,New Douglas,mobile
+ce177b4e-0837-48a3-9261-a7ab3aa2e4f9,view,2026-06-09 08:41:45,7.14,Hickmanport,desktop
+ff50bde4-3825-47b8-9cab-cc97663f1c97,click,2026-02-01 13:04:22,17.52,New Mary,tablet
+23b8c1e9-3924-46de-beb1-3b9046685257,click,2026-03-17 13:36:04,19.65,Patrickberg,tablet
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,login,2026-06-03 11:59:17,20.07,New Juliestad,desktop
+beb79919-3f22-4af8-a3be-d01d43cf2fde,purchase,2026-01-11 10:14:36,12.22,South Jesseland,tablet
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,click,2026-03-08 03:16:38,20.74,Novakmouth,tablet
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,click,2026-01-06 18:03:56,18.48,Kristenmouth,mobile
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,view,2026-04-06 06:22:40,4.68,West Angela,tablet
+1064005c-3985-43cf-bf76-be1d1efa2197,click,2026-03-14 21:36:59,12.53,Lopezshire,tablet
+f4188f3f-8a14-4e62-a95b-4715c333e861,purchase,2026-05-09 06:57:15,22.88,Millerport,tablet
+134c6c92-ec5b-427c-9fde-4fbf3ff350bf,login,2026-06-04 23:12:24,15.81,Lake Charles,tablet
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,click,2026-02-22 00:50:24,2.44,South Jennifer,tablet
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,login,2026-05-04 02:11:32,24.88,Lake Peter,tablet
+ab9099a4-35a2-40ae-9af3-05535ec42e08,purchase,2026-03-12 00:59:05,5.02,North Adamport,tablet
+81f76d1c-2dbc-4134-830f-f46e8026695f,login,2026-03-28 08:37:09,20.44,Kathleenville,tablet
+66245bfa-4fcc-439a-b683-d2e6337ea2df,view,2026-01-26 17:31:38,2.82,East Ryanside,tablet
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,login,2026-04-18 17:16:32,13.66,Garcialand,tablet
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,view,2026-03-10 17:21:36,16.96,New Carlymouth,tablet
+5fb8d16c-2720-497d-b2eb-d6899be578c7,click,2026-06-17 17:13:06,21.73,Smithchester,desktop
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,login,2026-03-17 07:16:36,22.4,Lake Rachelbury,tablet
+c241330b-01a9-471f-9e8a-774bcf36d58b,login,2026-04-22 01:31:43,12.77,Lake Oscar,tablet
+47378190-96da-4dac-b2ff-5d2a386ecbe0,login,2026-01-27 23:02:29,28.04,Kevinfort,mobile
+f4188f3f-8a14-4e62-a95b-4715c333e861,login,2026-01-29 08:06:20,8.68,East Ryanchester,mobile
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,purchase,2026-02-28 04:56:48,23.0,Pattonstad,tablet
+839fbc50-1223-4513-9496-f63cdc1110c1,view,2026-02-18 21:00:20,11.3,Lake Colleen,desktop
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,view,2026-04-26 07:20:18,11.33,South Daniel,tablet
+b92da22b-21df-406f-8a0b-3c3336d8393a,purchase,2026-03-01 03:48:33,19.64,South Martinfurt,desktop
+759cde66-bacf-43d0-8b1f-9163ce9ff57f,purchase,2026-06-06 03:16:04,29.79,Scottchester,desktop
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,purchase,2026-06-08 08:23:28,21.86,West Malik,mobile
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,login,2026-05-16 00:17:49,29.36,South Leon,desktop
+7914c120-c8dc-419f-be35-11287900f7f9,view,2026-03-19 07:55:51,16.0,Kellyfort,mobile
+5304317f-af42-412f-b838-b3268e944239,view,2026-04-22 19:47:31,10.45,West Nicholas,desktop
+29a3b2e9-5d65-4441-9588-42dea2bc372f,login,2026-06-08 13:08:24,1.06,Diazshire,tablet
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,login,2026-02-08 19:08:08,7.3,Lake Katrina,mobile
+1a2a73ed-562b-4f79-8374-59eef50bea63,login,2026-01-06 05:26:17,13.45,Hahnborough,tablet
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,login,2026-03-27 03:20:53,7.42,Marieland,mobile
+c0398710-8976-4334-a281-7efdae849217,view,2026-06-09 00:39:22,7.11,Chambersberg,mobile
+134c6c92-ec5b-427c-9fde-4fbf3ff350bf,login,2026-05-03 23:33:35,4.29,Johnberg,desktop
+451b4cf3-6123-4df7-b656-af7229d4beef,click,2026-05-19 21:14:35,17.37,Mccormickland,tablet
+956269f0-e5d7-4875-adad-d6c795a76d79,purchase,2026-03-29 04:48:09,9.12,Aguilarside,mobile
+b92da22b-21df-406f-8a0b-3c3336d8393a,purchase,2026-04-09 08:59:09,12.47,Stephensstad,desktop
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,purchase,2026-05-17 05:51:09,18.82,North Kaylastad,desktop
+9b49bd26-df57-459a-8715-a10343dac043,view,2026-02-02 07:11:36,1.5,New Tonyafurt,desktop
+839fbc50-1223-4513-9496-f63cdc1110c1,view,2026-05-27 03:45:21,23.6,Tammychester,desktop
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,view,2026-01-21 13:44:14,12.31,North Jonathanhaven,desktop
+405cacec-8774-49a9-b7d2-1e02ff01cf99,purchase,2026-05-26 00:35:14,22.66,South Neil,desktop
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,purchase,2026-03-31 22:01:51,9.09,West Whitney,tablet
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,view,2026-04-04 17:52:34,27.45,West Robertland,tablet
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,view,2026-01-23 12:55:20,16.76,West Larry,mobile
+f143262f-dc5c-4eed-8da0-365bf89897b9,purchase,2026-03-30 10:00:13,7.72,New Timothy,desktop
+839fbc50-1223-4513-9496-f63cdc1110c1,login,2026-04-03 11:04:41,27.67,South Jennifermouth,desktop
+371ecd7b-27cd-4130-8722-9389571aa876,purchase,2026-03-03 22:13:33,1.64,West Bradleyville,desktop
+7914c120-c8dc-419f-be35-11287900f7f9,login,2026-01-05 09:15:15,26.22,Deborahburgh,mobile
+db20a56e-dc81-4fe7-8eda-8bbb71710434,purchase,2026-06-30 13:45:09,14.43,New Greg,desktop
+24933b83-7577-40a9-a491-f0b2ea1fca65,login,2026-02-01 02:17:11,6.43,Anitamouth,mobile
+23e2fcb4-72d8-467d-894a-05e430b187ef,login,2026-02-15 00:31:30,22.43,Sotoburgh,desktop
+5304317f-af42-412f-b838-b3268e944239,purchase,2026-05-05 08:50:52,11.96,Fosterborough,mobile
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,click,2026-03-29 07:10:17,23.29,Priceborough,desktop
+5fb8d16c-2720-497d-b2eb-d6899be578c7,click,2026-02-09 23:01:30,9.32,Karenland,desktop
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,view,2026-04-23 02:38:10,14.03,Port Monicaburgh,tablet
+f4188f3f-8a14-4e62-a95b-4715c333e861,click,2026-03-13 00:43:08,27.44,Jamesville,desktop
+bf3c4c06-4343-48bc-89fa-6a688fb5d27b,view,2026-02-20 22:39:19,1.47,Rosemouth,mobile
+23e2fcb4-72d8-467d-894a-05e430b187ef,purchase,2026-04-26 22:05:08,0.58,Carrshire,tablet
+66245bfa-4fcc-439a-b683-d2e6337ea2df,view,2026-01-23 04:21:36,8.93,Michaelmouth,mobile
+ff50bde4-3825-47b8-9cab-cc97663f1c97,purchase,2026-04-30 21:07:07,11.46,Port Emily,mobile
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,click,2026-06-05 11:07:43,7.79,Samanthashire,desktop
+ccf3a171-56dc-4907-ba6c-34ab6712303a,view,2026-01-17 10:58:22,13.88,West David,tablet
+28f49481-a0a0-4dc4-a720-9bdf1c11f735,purchase,2026-03-01 07:10:26,4.28,East Nathanielberg,tablet
+7d154385-52fb-443b-9954-6eb400257ad1,purchase,2026-04-10 04:36:59,27.52,Barnesberg,tablet
+839fbc50-1223-4513-9496-f63cdc1110c1,login,2026-04-22 14:47:25,15.77,Hendersonfort,mobile
+93829b43-922f-415a-a1e3-db63ef7ddc76,login,2026-05-04 09:39:08,22.95,New Garrett,desktop
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,purchase,2026-02-26 02:04:03,2.13,East Leonard,mobile
+23b8c1e9-3924-46de-beb1-3b9046685257,purchase,2026-03-29 13:49:00,15.22,Port Michaeltown,desktop
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,view,2026-04-05 02:26:28,19.81,East Lisa,mobile
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,view,2026-04-20 01:09:43,0.45,Ortizfort,tablet
+ccf3a171-56dc-4907-ba6c-34ab6712303a,click,2026-03-22 16:58:41,16.12,Burnsland,desktop
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,view,2026-04-20 18:56:41,24.2,Port Kathleenport,mobile
+5be6128e-18c2-4797-a142-ea7d17be3111,login,2026-01-07 08:22:12,15.78,Jeffreyport,mobile
+29a3b2e9-5d65-4441-9588-42dea2bc372f,click,2026-02-02 15:54:38,24.47,Cunninghamfort,desktop
+1d53434b-b881-49b9-ae27-0da702f06b90,login,2026-04-17 17:54:34,11.25,New Dannyside,desktop
+81f631d4-a392-41a7-9777-a4774c66e0a8,purchase,2026-06-09 20:46:33,29.71,Amberton,mobile
+24933b83-7577-40a9-a491-f0b2ea1fca65,login,2026-05-28 13:52:33,19.65,Paynechester,tablet
+db20a56e-dc81-4fe7-8eda-8bbb71710434,login,2026-01-20 21:17:42,2.9,West Nancy,desktop
+405cacec-8774-49a9-b7d2-1e02ff01cf99,view,2026-01-07 06:12:16,1.78,Bakerland,mobile
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,purchase,2026-03-27 06:12:50,2.57,Port Lisaborough,desktop
+839fbc50-1223-4513-9496-f63cdc1110c1,click,2026-06-07 10:08:54,17.02,Michellechester,mobile
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,login,2026-02-02 05:31:49,6.97,Port Jamie,tablet
+edcd465e-3638-4821-b6e0-7cc06c52c49f,view,2026-02-10 04:25:22,8.21,New Michaelview,mobile
+1825bc54-30be-445f-a835-14f2ceb81f9d,click,2026-04-26 21:33:30,26.99,West Tiffany,tablet
+b92da22b-21df-406f-8a0b-3c3336d8393a,login,2026-02-26 19:46:35,5.46,Ashleyhaven,desktop
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,purchase,2026-06-24 19:01:39,17.65,East Sydneychester,tablet
+1d53434b-b881-49b9-ae27-0da702f06b90,login,2026-06-28 09:46:21,9.05,West Michelleberg,tablet
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,view,2026-05-17 04:53:04,20.34,East Dustin,tablet
+ff50bde4-3825-47b8-9cab-cc97663f1c97,view,2026-03-04 13:04:46,22.69,Port Megan,mobile
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,login,2026-03-18 06:07:05,15.07,Thomasview,desktop
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,login,2026-05-02 21:49:11,13.17,Brooksland,mobile
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,view,2026-05-04 00:55:09,29.07,South Zacharyview,desktop
+972a8469-1641-4f82-8b9d-2434e465e150,click,2026-05-15 21:33:12,23.53,Shawnfort,desktop
+7d154385-52fb-443b-9954-6eb400257ad1,purchase,2026-03-05 13:16:42,10.74,Port Kimland,desktop
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,purchase,2026-05-22 22:23:22,20.42,Reidstad,tablet
+405cacec-8774-49a9-b7d2-1e02ff01cf99,login,2026-06-15 01:46:56,23.19,Port Amandaborough,desktop
+5304317f-af42-412f-b838-b3268e944239,login,2026-03-25 10:16:55,2.55,South Joseph,mobile
+405cacec-8774-49a9-b7d2-1e02ff01cf99,purchase,2026-06-10 20:21:39,22.22,Matthewshire,desktop
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,login,2026-01-26 08:36:47,2.84,Kramerton,desktop
+81f76d1c-2dbc-4134-830f-f46e8026695f,click,2026-01-09 22:06:34,22.86,Lake Kristenmouth,mobile
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,login,2026-01-04 03:52:35,5.7,Port Ericmouth,desktop
+9b49bd26-df57-459a-8715-a10343dac043,view,2026-01-01 03:09:00,3.19,Harrisberg,mobile
+28f49481-a0a0-4dc4-a720-9bdf1c11f735,login,2026-06-21 07:06:23,17.95,Erikview,desktop
+f143262f-dc5c-4eed-8da0-365bf89897b9,login,2026-01-19 02:59:45,8.83,Johnstad,desktop
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,login,2026-05-10 00:50:07,21.77,North Randy,tablet
+5304317f-af42-412f-b838-b3268e944239,purchase,2026-03-01 07:46:34,20.59,South Diana,mobile
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,click,2026-05-17 15:28:14,9.1,North Jasonland,desktop
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,login,2026-01-26 18:25:33,5.1,New Erin,desktop
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,click,2026-01-02 19:16:49,14.58,Lake Matthewville,mobile
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,click,2026-06-17 01:28:34,28.33,Bensonfort,tablet
+0f1259e0-a18f-46b6-b535-106e122c9a56,view,2026-01-14 18:05:01,17.85,South Christopher,mobile
+81f631d4-a392-41a7-9777-a4774c66e0a8,login,2026-06-06 12:01:51,4.15,North Lawrenceport,mobile
+1d53434b-b881-49b9-ae27-0da702f06b90,click,2026-01-27 15:04:07,25.26,Ayalaberg,desktop
+ff50bde4-3825-47b8-9cab-cc97663f1c97,view,2026-05-05 13:57:41,10.11,North Alyssa,tablet
+7394988f-847f-49b4-a64d-1bcb702753a1,purchase,2026-01-02 15:29:42,9.08,South Michael,tablet
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,purchase,2026-02-11 08:54:37,14.42,South Christina,mobile
+1d53434b-b881-49b9-ae27-0da702f06b90,click,2026-03-27 21:39:29,8.81,North Peggy,tablet
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,view,2026-01-28 04:30:30,29.04,New Jessicastad,mobile
+956269f0-e5d7-4875-adad-d6c795a76d79,view,2026-03-25 09:05:47,8.48,Kyliebury,desktop
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,login,2026-02-23 18:45:46,27.97,East Angelaport,mobile
+5f987c71-a65e-488e-abf3-ad39fec21bbe,purchase,2026-06-01 06:15:42,20.48,Port Melanieport,tablet
+972a8469-1641-4f82-8b9d-2434e465e150,view,2026-02-09 21:26:47,28.29,Lake Peter,mobile
+81f76d1c-2dbc-4134-830f-f46e8026695f,click,2026-05-06 11:22:09,24.96,Port Rachaelbury,mobile
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,view,2026-04-07 02:20:38,4.26,Rodriguezfort,desktop
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,click,2026-05-04 21:40:45,19.79,New Pamelatown,tablet
+b8db0672-f42d-47cc-80d4-af5974273ca3,view,2026-03-12 02:50:22,2.31,Davidshire,tablet
+eb2263dd-87c5-421e-ac24-a3c5c754108f,view,2026-03-23 17:21:58,16.08,Amyburgh,tablet
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,login,2026-05-29 02:33:37,23.74,Bestland,desktop
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,login,2026-01-04 05:46:41,3.37,North Joseton,mobile
+b92da22b-21df-406f-8a0b-3c3336d8393a,click,2026-06-29 03:31:52,5.07,Port Raymondport,tablet
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,view,2026-05-03 01:21:06,29.01,Hendersonfurt,desktop
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,login,2026-01-17 00:08:29,0.42,West Christopher,desktop
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,purchase,2026-01-16 08:16:01,13.43,Port Eric,desktop
+5fb8d16c-2720-497d-b2eb-d6899be578c7,purchase,2026-03-05 10:46:00,10.41,Willisland,mobile
+eb2263dd-87c5-421e-ac24-a3c5c754108f,login,2026-03-02 05:29:40,8.93,Blairbury,mobile
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,purchase,2026-01-12 05:51:40,10.52,North Sandy,desktop
+81f631d4-a392-41a7-9777-a4774c66e0a8,purchase,2026-01-23 12:32:11,15.68,Salazarton,desktop
+f4188f3f-8a14-4e62-a95b-4715c333e861,login,2026-03-02 01:23:46,13.2,North Alexander,tablet
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,click,2026-01-27 15:27:11,2.11,East Tylerstad,mobile
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,login,2026-04-12 13:22:53,0.78,Garyberg,desktop
+839fbc50-1223-4513-9496-f63cdc1110c1,login,2026-05-26 14:12:40,20.35,Jessicaville,mobile
+23e2fcb4-72d8-467d-894a-05e430b187ef,purchase,2026-05-30 19:07:32,15.53,West Lindsayview,tablet
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,click,2026-04-12 17:20:15,16.84,West Jennifershire,desktop
+451b4cf3-6123-4df7-b656-af7229d4beef,view,2026-05-02 20:30:53,18.93,South Spencerstad,mobile
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,view,2026-01-11 18:21:53,11.93,Villarrealburgh,tablet
+8dcdcd03-969b-4662-8562-8059568cc69b,purchase,2026-03-13 09:32:57,13.54,West Kerri,desktop
+f143262f-dc5c-4eed-8da0-365bf89897b9,login,2026-06-23 15:35:34,21.17,East Joycetown,mobile
+9132b63e-f162-47e4-a9c3-49e03602f8ac,login,2026-01-09 13:13:53,17.36,East Brandonstad,tablet
+7412b293-4729-4739-a14f-f3d719db3ad0,click,2026-03-16 08:48:49,9.85,East Sarah,desktop
+43b7a3a6-9a8d-4a03-980d-7b71d8f56413,click,2026-06-16 12:10:14,20.15,New Lindachester,desktop
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,click,2026-02-13 14:19:01,17.95,Johnmouth,tablet
+1d53434b-b881-49b9-ae27-0da702f06b90,login,2026-02-22 16:09:13,10.5,New Nathanhaven,desktop
+01d74256-3860-4ab6-96a4-02f23ae8cc93,purchase,2026-05-11 17:55:30,24.43,East Jeffreyhaven,tablet
+24933b83-7577-40a9-a491-f0b2ea1fca65,login,2026-01-09 22:02:33,20.2,Jonesmouth,desktop
+759cde66-bacf-43d0-8b1f-9163ce9ff57f,purchase,2026-06-18 04:00:09,9.23,Kiaraport,mobile
+988c24c9-61b1-4d22-a280-1c4510435a10,purchase,2026-03-05 13:19:58,15.37,New Stephenstad,desktop
+7394988f-847f-49b4-a64d-1bcb702753a1,purchase,2026-02-08 23:11:43,17.29,Anneport,desktop
+7412b293-4729-4739-a14f-f3d719db3ad0,view,2026-05-24 14:40:26,19.1,South Micheal,tablet
+839fbc50-1223-4513-9496-f63cdc1110c1,purchase,2026-04-06 19:13:38,16.69,Lake Rachel,desktop
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,purchase,2026-05-28 16:06:14,5.69,East Adam,desktop
+01d74256-3860-4ab6-96a4-02f23ae8cc93,login,2026-03-21 14:54:24,25.98,East Ambertown,mobile
+7d154385-52fb-443b-9954-6eb400257ad1,purchase,2026-03-07 01:17:38,5.93,Port Dianeport,desktop
+9b49bd26-df57-459a-8715-a10343dac043,view,2026-01-21 04:26:15,12.33,New Tonya,desktop
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,view,2026-03-23 12:29:01,14.71,Woodwardberg,mobile
+edcd465e-3638-4821-b6e0-7cc06c52c49f,login,2026-05-19 04:32:27,23.9,Christopherbury,mobile
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,login,2026-06-24 05:39:45,8.32,Haynesstad,tablet
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,purchase,2026-03-31 00:34:09,23.44,New Codyberg,tablet
+766ecb15-474e-4c19-aef9-12766c006f61,view,2026-05-04 17:38:25,16.54,Jonesshire,mobile
+b09b2a5c-badc-432a-8159-0f538a0f4efb,login,2026-01-13 02:15:33,8.11,Batesberg,tablet
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,login,2026-02-15 23:26:10,22.82,Josemouth,desktop
+a8e56e0c-20de-435d-a031-d750c40db9b4,purchase,2026-06-29 19:40:05,29.69,Haynesmouth,mobile
+23e2fcb4-72d8-467d-894a-05e430b187ef,purchase,2026-03-03 18:15:23,9.0,Nelsonland,mobile
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,click,2026-02-09 08:42:33,10.52,Port Kayla,mobile
+81f76d1c-2dbc-4134-830f-f46e8026695f,login,2026-01-22 03:51:00,23.29,North Frank,mobile
+aefcfad8-efc8-4849-b3aa-7efe4458a885,click,2026-04-01 11:58:27,25.85,Richardside,tablet
+0f1259e0-a18f-46b6-b535-106e122c9a56,view,2026-03-11 13:44:25,5.06,South Kyle,mobile
+aefcfad8-efc8-4849-b3aa-7efe4458a885,purchase,2026-02-21 11:01:35,24.18,North Ericport,tablet
+dc713d96-0c0f-4195-817a-f08a1745d6d8,click,2026-06-10 11:14:27,17.95,East Marymouth,mobile
+956269f0-e5d7-4875-adad-d6c795a76d79,click,2026-01-29 19:14:20,8.75,Lake Johnstad,desktop
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,login,2026-03-18 22:37:58,4.15,Lake Kentburgh,desktop
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,click,2026-01-07 00:51:10,26.02,Bondside,mobile
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,purchase,2026-05-26 06:17:53,7.57,North Steven,tablet
+956269f0-e5d7-4875-adad-d6c795a76d79,purchase,2026-06-06 02:25:49,22.87,North Alexander,tablet
+1d53434b-b881-49b9-ae27-0da702f06b90,view,2026-06-11 05:48:55,4.35,East James,tablet
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,view,2026-03-19 18:50:47,11.32,Ginaland,mobile
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,login,2026-04-24 01:49:32,12.15,Samanthaland,tablet
+9132b63e-f162-47e4-a9c3-49e03602f8ac,click,2026-01-05 05:35:46,13.7,East Rachelmouth,desktop
+956269f0-e5d7-4875-adad-d6c795a76d79,login,2026-06-07 03:36:18,26.08,North Rebecca,tablet
+371ecd7b-27cd-4130-8722-9389571aa876,view,2026-06-11 01:04:47,19.08,Davidmouth,tablet
+28f49481-a0a0-4dc4-a720-9bdf1c11f735,login,2026-01-10 19:59:19,23.89,New Ryan,desktop
+a28defe3-9bf0-4273-9247-6f57a5e5a5ab,view,2026-05-21 16:05:32,24.76,Crawfordfurt,desktop
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,click,2026-05-13 16:00:10,24.87,Thompsonborough,desktop
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,purchase,2026-06-26 09:00:16,17.03,West Joshua,desktop
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,login,2026-06-21 13:03:11,1.47,North Christina,tablet
+81f631d4-a392-41a7-9777-a4774c66e0a8,login,2026-04-30 19:19:19,3.81,Lake Kenneth,mobile
+81f76d1c-2dbc-4134-830f-f46e8026695f,view,2026-03-22 00:01:22,0.12,Brownview,desktop
+ab9099a4-35a2-40ae-9af3-05535ec42e08,purchase,2026-03-16 08:58:50,26.48,South James,desktop
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,click,2026-06-21 18:46:46,2.89,Lake Virginia,desktop
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,login,2026-04-16 13:37:25,11.22,South Kimberlystad,tablet
+fc377a4c-4a15-444d-85e7-ce8a3a578a8e,login,2026-04-04 03:29:29,11.95,Coopershire,desktop
+ccf3a171-56dc-4907-ba6c-34ab6712303a,purchase,2026-04-08 13:19:20,12.93,Paulburgh,mobile
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,login,2026-01-06 01:27:44,0.13,Carlatown,desktop
+c241330b-01a9-471f-9e8a-774bcf36d58b,purchase,2026-06-23 22:33:59,17.85,Brianfort,tablet
+1825bc54-30be-445f-a835-14f2ceb81f9d,view,2026-04-13 19:19:59,0.38,Katiebury,tablet
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,login,2026-01-31 23:54:19,29.65,East Dianeview,desktop
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,purchase,2026-04-14 15:10:25,14.38,Port Wendybury,mobile
+f143262f-dc5c-4eed-8da0-365bf89897b9,login,2026-04-22 18:55:10,21.95,Kellyburgh,mobile
+5be6128e-18c2-4797-a142-ea7d17be3111,click,2026-02-04 04:41:13,11.09,New Louis,desktop
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,view,2026-05-24 07:49:08,23.23,Robintown,mobile
+839fbc50-1223-4513-9496-f63cdc1110c1,purchase,2026-05-17 14:19:40,2.15,Staceyshire,tablet
+23b8c1e9-3924-46de-beb1-3b9046685257,purchase,2026-01-28 14:14:40,13.26,Port Vanessa,tablet
+a28defe3-9bf0-4273-9247-6f57a5e5a5ab,purchase,2026-06-21 04:40:35,27.6,Weaverburgh,tablet
+1825bc54-30be-445f-a835-14f2ceb81f9d,view,2026-04-06 05:35:57,25.81,North Brianbury,mobile
+1a2a73ed-562b-4f79-8374-59eef50bea63,purchase,2026-01-04 20:52:16,22.6,Smithborough,tablet
+310c0c00-3fa7-4104-9bf9-0e27dc96925e,view,2026-06-06 14:18:28,10.61,West Jennifer,desktop
+bf3c4c06-4343-48bc-89fa-6a688fb5d27b,purchase,2026-06-28 09:49:43,7.51,Brianberg,tablet
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,purchase,2026-04-24 21:47:48,16.65,Port Daniel,tablet
+ccf3a171-56dc-4907-ba6c-34ab6712303a,click,2026-04-13 04:42:42,23.39,Susanstad,tablet
+972a8469-1641-4f82-8b9d-2434e465e150,click,2026-05-17 19:23:06,6.24,Willismouth,tablet
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,purchase,2026-02-28 14:19:39,22.46,Derekburgh,desktop
+839fbc50-1223-4513-9496-f63cdc1110c1,login,2026-05-23 05:00:28,23.54,Connerfort,mobile
+5cec4eb5-edd9-4831-9ca3-5cfb04fc6d82,view,2026-05-07 01:23:57,3.47,Grantside,desktop
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,login,2026-05-15 16:13:32,15.9,Jeffreyshire,mobile
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,click,2026-06-08 03:37:54,4.05,South Kurt,tablet
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,click,2026-05-14 16:38:07,16.44,Davidtown,mobile
+db20a56e-dc81-4fe7-8eda-8bbb71710434,view,2026-05-17 07:35:47,28.64,Rosalesshire,mobile
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,login,2026-01-07 06:54:52,0.51,New Lucas,mobile
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,login,2026-06-07 01:18:48,28.47,Lake Ariana,desktop
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,click,2026-04-07 08:23:23,18.89,West Julie,tablet
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,view,2026-02-16 05:08:29,12.76,Toniburgh,desktop
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,purchase,2026-05-04 12:50:42,8.4,Port Jennamouth,desktop
+6c307511-b2b9-437a-a8df-6ec4ce4a2bbd,purchase,2026-03-28 17:26:46,29.23,West Jasonland,mobile
+885f6e66-c2b6-42c5-ba5d-310011b7e948,click,2026-03-10 01:21:38,11.78,Kristintown,tablet
+db20a56e-dc81-4fe7-8eda-8bbb71710434,login,2026-01-10 08:23:00,9.37,Kimchester,desktop
+310c0c00-3fa7-4104-9bf9-0e27dc96925e,purchase,2026-02-02 07:11:35,1.83,Snyderfurt,mobile
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,login,2026-03-10 04:51:21,13.66,Garciafort,tablet
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,click,2026-06-03 03:44:53,20.02,East Shannon,tablet
+23e2fcb4-72d8-467d-894a-05e430b187ef,purchase,2026-06-05 04:30:59,3.67,West Andrewview,tablet
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,login,2026-01-21 08:03:14,5.0,West Georgefurt,desktop
+14296c07-f26b-4776-913e-4de2e0c53cb8,click,2026-02-01 05:52:09,5.09,New Shellyland,mobile
+766ecb15-474e-4c19-aef9-12766c006f61,click,2026-03-07 14:57:49,22.01,Bushchester,mobile
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,login,2026-05-07 22:09:38,10.12,New Pamela,desktop
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,login,2026-01-31 12:09:24,7.96,North Markborough,tablet
+0f1259e0-a18f-46b6-b535-106e122c9a56,login,2026-03-21 11:22:56,14.93,Donnaport,tablet
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,login,2026-02-16 03:03:18,15.04,North Philipside,tablet
+fc377a4c-4a15-444d-85e7-ce8a3a578a8e,click,2026-06-13 02:00:20,4.8,Hernandezstad,mobile
+b09b2a5c-badc-432a-8159-0f538a0f4efb,login,2026-01-01 17:46:54,6.93,Millerfort,tablet
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,login,2026-02-08 18:33:07,25.77,North Jamieport,mobile
+5304317f-af42-412f-b838-b3268e944239,login,2026-01-16 21:50:59,14.21,Anthonyport,desktop
+3139d32c-93cd-49bf-9c94-1cf0dc98d2c1,purchase,2026-06-02 09:47:23,27.94,Ruizview,mobile
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,view,2026-01-18 16:43:43,6.81,Lopezfurt,mobile
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,click,2026-03-13 17:32:11,8.21,South Bradley,mobile
+b09b2a5c-badc-432a-8159-0f538a0f4efb,click,2026-03-27 09:20:20,3.67,Bakerview,tablet
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,purchase,2026-04-20 13:34:46,6.77,East Karenville,tablet
+9a1de644-815e-46d1-bb8f-aa1837f8a88b,view,2026-01-17 15:25:30,2.16,Lindseychester,desktop
+366eb16f-508e-4ad7-b7c9-3acfe059a0ee,click,2026-05-27 21:20:40,9.89,New Bruce,tablet
+81f631d4-a392-41a7-9777-a4774c66e0a8,login,2026-03-17 04:02:42,11.13,Sheppardfort,desktop
+edcd465e-3638-4821-b6e0-7cc06c52c49f,click,2026-04-22 05:02:31,22.21,South Kent,mobile
+5fb8d16c-2720-497d-b2eb-d6899be578c7,click,2026-03-18 15:55:18,17.79,New Ashleyhaven,desktop
+a6f2f7b8-0cf3-4b58-9910-8be58ce21ea3,purchase,2026-06-05 10:22:08,22.0,North Stacy,tablet
+db20a56e-dc81-4fe7-8eda-8bbb71710434,purchase,2026-03-29 04:40:36,4.6,East Teresa,desktop
+972a8469-1641-4f82-8b9d-2434e465e150,purchase,2026-06-06 23:42:00,16.29,East Brad,tablet
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,login,2026-01-16 05:13:25,28.53,Harrisberg,mobile
+db20a56e-dc81-4fe7-8eda-8bbb71710434,view,2026-06-11 23:13:32,25.49,Luisland,tablet
+beb79919-3f22-4af8-a3be-d01d43cf2fde,login,2026-01-17 21:34:38,6.24,Hawkinsside,mobile
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,view,2026-03-05 07:51:39,28.84,Apriltown,mobile
+0f844fef-1931-49ee-a56c-0941fbf24050,click,2026-06-02 17:35:29,2.88,Rodriguezberg,mobile
+14296c07-f26b-4776-913e-4de2e0c53cb8,view,2026-01-29 18:39:39,21.06,North Annaville,desktop
+81f631d4-a392-41a7-9777-a4774c66e0a8,login,2026-06-02 13:50:24,17.47,Mikaylastad,tablet
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,view,2026-06-20 11:16:49,2.34,Bakerfort,tablet
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,view,2026-04-22 01:49:17,19.91,Johnsonview,mobile
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,click,2026-03-20 05:59:41,7.9,New Charlotte,desktop
+1d53434b-b881-49b9-ae27-0da702f06b90,click,2026-05-15 16:41:44,9.61,Williamsmouth,desktop
+451b4cf3-6123-4df7-b656-af7229d4beef,login,2026-05-15 02:01:38,28.31,North Julie,mobile
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,login,2026-06-28 19:24:07,4.75,Pennytown,mobile
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,view,2026-03-07 14:34:12,9.49,Larryfort,mobile
+885f6e66-c2b6-42c5-ba5d-310011b7e948,click,2026-06-16 15:39:50,28.94,Port Jeremyport,mobile
+a013ac6e-deda-4e16-9b3d-bd5ce9a1fa6f,click,2026-05-25 10:00:12,13.95,Schroedermouth,mobile
+371ecd7b-27cd-4130-8722-9389571aa876,purchase,2026-02-22 07:35:17,24.25,Jacobsland,desktop
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,login,2026-02-06 11:50:37,6.53,Lewischester,desktop
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,login,2026-05-24 21:03:10,21.36,Malonestad,desktop
+1d53434b-b881-49b9-ae27-0da702f06b90,login,2026-06-09 10:13:06,20.35,New Laceyland,desktop
+ddd1dfb2-3b98-4ef8-9af6-1a26146d3f31,login,2026-03-02 09:56:19,28.57,Taylorhaven,desktop
+9b49bd26-df57-459a-8715-a10343dac043,purchase,2026-06-20 17:59:12,2.93,East Jamesborough,mobile
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,login,2026-06-12 12:35:38,0.46,East Antonioton,mobile
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,purchase,2026-06-28 06:20:05,24.73,Janetview,desktop
+1825bc54-30be-445f-a835-14f2ceb81f9d,login,2026-03-13 12:38:39,17.51,Wagnerville,desktop
+c241330b-01a9-471f-9e8a-774bcf36d58b,login,2026-05-13 06:30:09,29.92,East Nathanmouth,mobile
+839fbc50-1223-4513-9496-f63cdc1110c1,view,2026-02-04 11:35:59,24.3,Matthewsstad,mobile
+ff50bde4-3825-47b8-9cab-cc97663f1c97,login,2026-03-08 20:18:59,1.38,Port Patricia,desktop
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,purchase,2026-05-26 10:24:42,27.73,West Anthonyton,desktop
+ccf3a171-56dc-4907-ba6c-34ab6712303a,view,2026-02-01 15:12:12,14.93,Port Jeffrey,desktop
+1825bc54-30be-445f-a835-14f2ceb81f9d,view,2026-02-13 17:05:53,5.27,West Denise,mobile
+7412b293-4729-4739-a14f-f3d719db3ad0,click,2026-04-10 16:03:50,8.47,Port Kimberlytown,mobile
+17fc695a-07a0-4a6e-8822-e8f36c031199,purchase,2026-04-03 01:27:11,19.45,Lake Glen,desktop
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,view,2026-06-05 12:18:01,1.92,East Johnnyport,desktop
+f143262f-dc5c-4eed-8da0-365bf89897b9,purchase,2026-05-19 09:36:41,12.64,Rodneyfurt,tablet
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,purchase,2026-06-15 08:40:45,18.96,Stephenborough,tablet
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,view,2026-04-01 14:58:13,23.48,Ericafurt,desktop
+eb2263dd-87c5-421e-ac24-a3c5c754108f,view,2026-04-24 11:54:27,10.39,North Williamstad,tablet
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,click,2026-04-20 00:34:47,11.71,Kennethville,mobile
+972a8469-1641-4f82-8b9d-2434e465e150,click,2026-04-04 13:03:49,17.95,West Vanessamouth,mobile
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,click,2026-06-17 06:50:30,1.85,Joseport,desktop
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,click,2026-02-06 13:49:17,23.03,New Kathy,mobile
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,login,2026-06-24 16:50:43,7.51,Port Meredithfurt,mobile
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,login,2026-05-09 06:17:39,22.95,Erintown,mobile
+b09b2a5c-badc-432a-8159-0f538a0f4efb,view,2026-05-08 06:23:16,10.71,Brightview,mobile
+ddd1dfb2-3b98-4ef8-9af6-1a26146d3f31,purchase,2026-06-26 02:30:51,17.82,Sullivanton,tablet
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,click,2026-04-24 05:05:14,27.43,West Jessica,mobile
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,click,2026-02-13 04:17:15,28.43,Knoxstad,tablet
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,purchase,2026-04-09 12:15:30,25.12,Meganside,desktop
+a8e56e0c-20de-435d-a031-d750c40db9b4,click,2026-02-05 04:09:15,5.35,Connorberg,mobile
+371ecd7b-27cd-4130-8722-9389571aa876,login,2026-05-24 20:55:56,7.06,Jessicaside,mobile
+bd9c66b3-ad3c-4d6d-9a3d-1fa7bc8960a9,view,2026-05-29 03:27:23,0.12,Lake Rachel,tablet
+ab9099a4-35a2-40ae-9af3-05535ec42e08,purchase,2026-05-08 01:53:11,10.29,East Michaelport,mobile
+956269f0-e5d7-4875-adad-d6c795a76d79,login,2026-03-23 15:32:39,0.76,Nathanshire,tablet
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,purchase,2026-02-27 02:22:39,23.25,Yorkfort,tablet
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,login,2026-01-11 10:09:09,11.27,South Pamelahaven,tablet
+1d53434b-b881-49b9-ae27-0da702f06b90,login,2026-01-24 06:22:57,10.16,Morenochester,desktop
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,purchase,2026-01-11 11:56:49,22.0,East Victoria,desktop
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,view,2026-03-08 12:57:26,19.51,Benitezmouth,mobile
+a748dbcf-ac61-4e63-8dde-29a6baa4b71a,click,2026-01-28 19:28:22,6.77,Michelleburgh,tablet
+ddd1dfb2-3b98-4ef8-9af6-1a26146d3f31,view,2026-06-01 06:07:44,9.27,South Marvinburgh,tablet
+e27a984d-6548-41d0-bfcd-9eb1a7cad415,purchase,2026-03-02 20:36:55,5.41,North Shannonborough,mobile
+dd2467ac-778e-4db3-a93d-ffbc6c6fa611,view,2026-05-28 19:25:04,25.54,New Kathy,tablet
+17fc695a-07a0-4a6e-8822-e8f36c031199,purchase,2026-04-06 01:35:40,18.11,East Christinachester,tablet
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,login,2026-03-20 07:56:59,28.11,Sanfordfurt,mobile
+ff50bde4-3825-47b8-9cab-cc97663f1c97,login,2026-01-01 21:45:35,7.22,New Jamesstad,desktop
+fc377a4c-4a15-444d-85e7-ce8a3a578a8e,login,2026-01-03 17:36:14,24.67,Katherinehaven,tablet
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,click,2026-02-07 00:09:06,13.45,Lake Adambury,desktop
+aefcfad8-efc8-4849-b3aa-7efe4458a885,purchase,2026-02-13 22:28:28,20.83,Larryville,desktop
+0e51f30d-c6a7-4e39-84b0-32ccd7c524a5,login,2026-03-16 11:28:29,21.64,Garyton,mobile
+f143262f-dc5c-4eed-8da0-365bf89897b9,view,2026-02-27 21:43:23,22.0,Stephenhaven,mobile
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,view,2026-04-26 19:17:06,26.46,Ryanberg,desktop
+a8e56e0c-20de-435d-a031-d750c40db9b4,view,2026-03-08 13:15:02,3.13,Howardborough,desktop
+b09b2a5c-badc-432a-8159-0f538a0f4efb,purchase,2026-02-02 00:24:46,4.96,Smithbury,mobile
+17fc695a-07a0-4a6e-8822-e8f36c031199,click,2026-05-22 04:51:08,0.7,East Jessica,desktop
+5be6128e-18c2-4797-a142-ea7d17be3111,login,2026-04-25 12:10:04,10.32,North Michael,desktop
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,login,2026-05-07 07:44:16,16.46,South Nancyview,mobile
+7e570ddf-8270-40a8-a369-b584ff5e9ff0,view,2026-05-30 18:17:02,21.16,New Virginiaville,desktop
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,purchase,2026-05-07 21:50:45,18.26,North Hannahchester,desktop
+a9488d99-0bbb-4599-91ce-5dd2b45ed1f0,login,2026-03-28 06:39:16,3.13,Martinezview,mobile
+29a3b2e9-5d65-4441-9588-42dea2bc372f,view,2026-04-03 02:50:49,20.95,East Heather,tablet
+310c0c00-3fa7-4104-9bf9-0e27dc96925e,click,2026-05-03 09:27:49,19.85,West Robertville,desktop
+b02b61c4-a3d7-4628-ace6-6fa2fd5166e6,login,2026-05-09 15:23:39,1.58,Cindyberg,tablet
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,view,2026-03-23 07:52:10,4.69,New Jenniferville,desktop
+bdd640fb-0667-4ad1-9c80-317fa3b1799d,view,2026-02-24 21:30:32,2.72,Port Danielborough,tablet
+0f1259e0-a18f-46b6-b535-106e122c9a56,view,2026-04-29 06:09:14,6.07,Port Jose,mobile
+aefcfad8-efc8-4849-b3aa-7efe4458a885,purchase,2026-04-12 14:02:15,19.18,West Jade,mobile
+f4188f3f-8a14-4e62-a95b-4715c333e861,login,2026-02-27 08:26:10,9.32,North Amy,desktop
+f4188f3f-8a14-4e62-a95b-4715c333e861,view,2026-06-26 18:34:09,26.86,Lake Sarah,desktop
+371ecd7b-27cd-4130-8722-9389571aa876,view,2026-03-06 04:43:28,5.63,North Alexander,desktop
+988c24c9-61b1-4d22-a280-1c4510435a10,purchase,2026-01-18 06:46:59,13.43,Port Audreyfort,desktop
+81f76d1c-2dbc-4134-830f-f46e8026695f,view,2026-01-29 23:03:49,7.98,Port Williamville,desktop
+edcd465e-3638-4821-b6e0-7cc06c52c49f,login,2026-06-25 16:34:39,4.62,Dawnmouth,tablet
+93829b43-922f-415a-a1e3-db63ef7ddc76,login,2026-02-27 11:33:48,2.66,Stevenville,desktop
+a8e56e0c-20de-435d-a031-d750c40db9b4,view,2026-06-07 21:41:09,29.12,Port Benjamin,tablet
+451b4cf3-6123-4df7-b656-af7229d4beef,login,2026-02-26 10:08:28,25.24,Lauriemouth,tablet
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,view,2026-03-24 17:16:53,17.22,North Melissaton,mobile
+f4188f3f-8a14-4e62-a95b-4715c333e861,click,2026-01-02 21:04:34,2.46,Lake Deborah,tablet
+17fc695a-07a0-4a6e-8822-e8f36c031199,purchase,2026-03-05 19:40:13,3.7,Patriciaview,desktop
+ddd1dfb2-3b98-4ef8-9af6-1a26146d3f31,purchase,2026-06-20 13:59:33,29.17,West Lisaburgh,mobile
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,login,2026-01-23 02:29:44,12.76,Rossmouth,tablet
+f8cda88b-436d-46e2-b83c-fe0be037e5ed,purchase,2026-02-22 18:50:02,29.92,Vaughnfort,tablet
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,click,2026-06-05 07:47:59,9.66,Banksburgh,tablet
+47378190-96da-4dac-b2ff-5d2a386ecbe0,login,2026-01-22 22:52:54,11.7,Lake Jessica,desktop
+2a45c2ab-8cbf-4db0-b264-accc79ac1b1e,click,2026-06-13 22:57:19,25.71,North Robert,tablet
+81f631d4-a392-41a7-9777-a4774c66e0a8,login,2026-04-25 17:05:45,23.62,Phammouth,tablet
+5f987c71-a65e-488e-abf3-ad39fec21bbe,view,2026-02-05 04:44:07,3.46,Maxwelltown,mobile
+e2acf72f-9e57-4f7a-a0ee-89aed453dd32,login,2026-06-17 11:53:40,27.76,South Samantha,tablet
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,login,2026-01-22 22:19:36,23.59,Alexanderland,tablet
+dc713d96-0c0f-4195-817a-f08a1745d6d8,view,2026-02-20 19:12:15,8.0,Alexanderhaven,tablet
+7d154385-52fb-443b-9954-6eb400257ad1,view,2026-05-30 00:56:35,1.22,Lake Morgan,desktop
+c0398710-8976-4334-a281-7efdae849217,purchase,2026-04-11 19:10:47,18.59,South Dorothybury,tablet
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,view,2026-04-04 13:57:18,1.26,Elizabethfurt,desktop
+5ab33edf-6e59-4ed3-a8b3-17fa18d0752b,purchase,2026-01-29 20:46:47,1.57,North Dawnburgh,desktop
+10f1bc81-448a-4a9e-a6b2-bc5b50c187fc,click,2026-04-09 04:06:56,0.7,Christianburgh,desktop
+beb79919-3f22-4af8-a3be-d01d43cf2fde,click,2026-01-15 12:53:50,25.3,Floresmouth,tablet
+1825bc54-30be-445f-a835-14f2ceb81f9d,login,2026-02-24 00:18:22,29.18,New Jeffreyfurt,mobile
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,click,2026-03-20 07:24:25,29.23,North Stephen,desktop
+03c72ba8-d605-4770-8a63-f881ffd0f9d5,click,2026-06-05 14:08:53,8.16,Millerfort,desktop
+1064005c-3985-43cf-bf76-be1d1efa2197,login,2026-03-28 19:29:18,5.72,Davidfort,mobile
+5715bd6f-a416-4293-84c2-e2e3444ea7c8,view,2026-05-25 17:03:55,22.81,North Richardton,desktop
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,purchase,2026-04-19 04:25:07,2.06,Port Christopherport,tablet
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,view,2026-06-22 20:13:02,4.16,Lake Emily,tablet
+edcd465e-3638-4821-b6e0-7cc06c52c49f,login,2026-03-08 04:29:44,5.29,Marciabury,mobile
+6b65a6a4-8b81-48f6-b38a-088ca65ed389,purchase,2026-06-13 22:48:16,1.09,Riverafort,mobile
+98ae4334-6c12-4ce8-ae34-0454cac5b68c,purchase,2026-05-20 03:52:07,8.29,Jenniferville,desktop
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,view,2026-01-19 22:05:21,19.1,North Matthew,mobile
+1825bc54-30be-445f-a835-14f2ceb81f9d,login,2026-06-11 03:32:21,7.33,Amystad,desktop
+7394988f-847f-49b4-a64d-1bcb702753a1,view,2026-05-17 08:00:17,5.41,North Pennyfort,desktop
+5f987c71-a65e-488e-abf3-ad39fec21bbe,click,2026-01-28 06:32:26,10.39,Rodriguezborough,desktop
+766ecb15-474e-4c19-aef9-12766c006f61,login,2026-02-06 10:00:56,8.62,Port Philipmouth,desktop
+b74d0fb1-32e7-4629-8fad-c1a606cb0fb3,purchase,2026-06-10 02:42:02,25.63,Lake Matthew,mobile
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,purchase,2026-05-28 00:34:18,20.36,Williamsshire,desktop
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,view,2026-01-24 22:14:34,15.45,Ellisshire,tablet
+23b8c1e9-3924-46de-beb1-3b9046685257,view,2026-04-08 21:43:51,27.35,South Adam,tablet
+ddd1dfb2-3b98-4ef8-9af6-1a26146d3f31,login,2026-05-23 23:00:20,6.79,New Savannahshire,tablet
+beb79919-3f22-4af8-a3be-d01d43cf2fde,click,2026-04-04 18:37:33,12.77,Lake Beth,desktop
+dc713d96-0c0f-4195-817a-f08a1745d6d8,view,2026-05-22 20:21:06,7.63,North Paul,desktop
+24933b83-7577-40a9-a491-f0b2ea1fca65,view,2026-04-27 14:44:50,17.58,Williamfurt,mobile
+3da9c2a9-0ed4-4f1a-bd4c-bf374eb93eff,click,2026-03-23 07:07:08,16.89,West Raymond,tablet
+1064005c-3985-43cf-bf76-be1d1efa2197,click,2026-03-08 13:50:16,9.02,Shawnberg,mobile
+eb2263dd-87c5-421e-ac24-a3c5c754108f,login,2026-01-27 19:57:55,10.15,Morrisonhaven,desktop
+080aadfb-e7c9-4b26-9141-25c63a9bedd4,click,2026-02-28 01:02:10,25.86,Jenniferside,desktop
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,click,2026-05-03 20:03:06,5.73,East Jason,tablet
+db20a56e-dc81-4fe7-8eda-8bbb71710434,purchase,2026-05-19 17:16:23,27.0,Glendaberg,tablet
+c0398710-8976-4334-a281-7efdae849217,click,2026-05-18 22:41:14,20.45,New Amy,tablet
+972a8469-1641-4f82-8b9d-2434e465e150,view,2026-05-04 16:03:50,29.92,Jenniferstad,desktop
+287d06ca-6f4c-469a-8b22-d3081c8eaee9,view,2026-04-20 04:24:56,11.71,Aguilarchester,mobile
+66245bfa-4fcc-439a-b683-d2e6337ea2df,purchase,2026-05-11 22:12:08,10.36,Nataliechester,tablet
+3eabedcb-baa8-4dd4-88bd-64072bcfbe01,view,2026-06-06 22:58:23,27.21,New Danielfurt,tablet
+28f49481-a0a0-4dc4-a720-9bdf1c11f735,click,2026-01-29 05:16:17,25.38,Lake Brianview,tablet
+9b49bd26-df57-459a-8715-a10343dac043,purchase,2026-05-26 16:06:56,8.88,West Frances,desktop
+ec1b8ca1-f91e-4d4c-9ff4-9b7889463e85,click,2026-01-29 10:24:20,21.78,Lake Kristenborough,tablet
+db20a56e-dc81-4fe7-8eda-8bbb71710434,purchase,2026-05-27 08:00:08,28.41,West Lisaville,desktop
+7c441fe7-ab42-40a7-874a-493b3ceddf2d,login,2026-04-30 15:16:30,6.75,Lake Deborah,mobile
+766ecb15-474e-4c19-aef9-12766c006f61,click,2026-03-17 12:20:35,12.67,New Kristen,desktop
+988c24c9-61b1-4d22-a280-1c4510435a10,click,2026-06-05 02:46:45,17.61,Heatherton,desktop
+759cde66-bacf-43d0-8b1f-9163ce9ff57f,view,2026-06-29 21:43:55,1.7,Hughesmouth,tablet
+66245bfa-4fcc-439a-b683-d2e6337ea2df,login,2026-04-18 05:05:13,14.22,North Juliaborough,mobile
+ce88cb2d-d4e8-4839-bc3e-058be0f3eab0,login,2026-05-01 12:01:37,26.04,Greerstad,desktop
+d0e6e660-7c69-4ee1-bb5e-4bcf15ed6269,click,2026-05-27 15:03:25,12.45,Port Jenny,mobile
+4b0dbb41-8d52-48f1-942c-3fe860e7a113,purchase,2026-02-07 13:45:52,10.35,Shaneland,tablet
+81f631d4-a392-41a7-9777-a4774c66e0a8,purchase,2026-02-06 07:22:26,9.56,Lake Willie,tablet
+7412b293-4729-4739-a14f-f3d719db3ad0,login,2026-03-15 05:52:16,14.68,South Joshuaview,tablet
